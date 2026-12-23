@@ -9,6 +9,7 @@ Live site: https://navkn.github.io/greenvita/
 | A product photo | Upload the photo to `assets/img/p`, then set its path in `/admin.html` > More. Upload a small copy too, with `-s` before `.webp` |
 | YouTube videos on a product | `/admin.html` > More > paste the YouTube links |
 | Films on the front page | `homeFilms` in `data/site.json` |
+| A kit film | Replace the `.mp4` and `.jpg` with the kit's name in `assets/kits` |
 | Words in a product film | `data/how.json` |
 | Customer feedback | `/admin.html` > Customer feedback. Files live in `assets/feedback`, the list in `data/reviews.json` |
 | Our promise, customer numbers | `/admin.html` > Shop details, or `about` in `data/site.json` |
