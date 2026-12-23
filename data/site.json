@@ -1,0 +1,284 @@
+{
+ "shop": {
+  "name": "GreenVita Agro Tech",
+  "whatsapp": "919030805767",
+  "phoneDisplay": "+91 90308 05767",
+  "instagram": "https://www.instagram.com/greenvita_argrotech",
+  "youtube": "https://www.youtube.com/@greenvitaagrotech"
+ },
+ "theme": {
+  "green": "#1f7a3a",
+  "accent": "#ffc21a",
+  "background": "#eaf3fb",
+  "ink": "#10233b"
+ },
+ "defaultLanguage": "en",
+ "hero": {
+  "title": "{n} packs. One drum.",
+  "title_te": "{n} ప్యాక్‌లు. ఒకే డ్రమ్.",
+  "text": "Every pack is measured. You only mix and use.",
+  "text_te": "ప్రతి ప్యాక్ కొలిచి ఉంటుంది. కలిపి వాడటమే."
+ },
+ "orders": {
+  "sheetUrl": "",
+  "payments": [
+   {
+    "id": "upi",
+    "label": "UPI",
+    "label_te": "UPI"
+   },
+   {
+    "id": "cash",
+    "label": "Cash",
+    "label_te": "నగదు"
+   },
+   {
+    "id": "bank",
+    "label": "Bank transfer",
+    "label_te": "బ్యాంక్ ట్రాన్స్‌ఫర్"
+   }
+  ],
+  "onlinePayment": {
+   "enabled": false,
+   "provider": "",
+   "checkoutUrl": ""
+  }
+ },
+ "categories": [
+  {
+   "id": "kits",
+   "name": "Crop kits",
+   "name_te": "పంట కిట్లు",
+   "note": "Everything measured and packed together",
+   "note_te": "అన్నీ కొలిచి ఒకే కిట్‌గా",
+   "color": "#0b7a45"
+  },
+  {
+   "id": "pesticides",
+   "name": "Pesticides",
+   "name_te": "పురుగు మందులు",
+   "note": "Insects, mites and borers",
+   "note_te": "పురుగులు, నల్లి, తొలిచే పురుగులు",
+   "color": "#643a9b"
+  },
+  {
+   "id": "fungicides",
+   "name": "Fungicides",
+   "name_te": "తెగుళ్ళ మందులు",
+   "note": "Blast, blight, mildew and spots",
+   "note_te": "అగ్గి తెగులు, బూజు, మచ్చలు",
+   "color": "#14658a"
+  },
+  {
+   "id": "herbicides",
+   "name": "Herbicides",
+   "name_te": "కలుపు మందులు",
+   "note": "Weeds before and after sowing",
+   "note_te": "విత్తే ముందు, తర్వాత కలుపు",
+   "color": "#80560c"
+  },
+  {
+   "id": "micro",
+   "name": "Micronutrients",
+   "name_te": "సూక్ష్మ పోషకాలు",
+   "note": "Zinc, iron, calcium, boron and more",
+   "note_te": "జింక్, ఇనుము, కాల్షియం, బోరాన్",
+   "color": "#a53420"
+  },
+  {
+   "id": "npk",
+   "name": "NPK",
+   "name_te": "ఎన్.పి.కె",
+   "note": "Phosphorus and potash",
+   "note_te": "భాస్వరం, పొటాష్",
+   "color": "#a85406"
+  },
+  {
+   "id": "organic",
+   "name": "Organic inputs",
+   "name_te": "సేంద్రియ ఉత్పత్తులు",
+   "note": "Seaweed, humic, amino and neem",
+   "note_te": "సముద్రపు నాచు, హ్యూమిక్, వేప",
+   "color": "#59520f"
+  },
+  {
+   "id": "bio",
+   "name": "Bio fertilizers",
+   "name_te": "జీవన ఎరువులు",
+   "note": "Living bacteria and fungi",
+   "note_te": "మేలు చేసే బ్యాక్టీరియా, శిలీంధ్రాలు",
+   "color": "#2f7a2b"
+  },
+  {
+   "id": "pgr",
+   "name": "Growth and flowering",
+   "name_te": "ఎదుగుదల, పూత",
+   "note": "Flowers, fruit size and colour",
+   "note_te": "పూత, కాయ సైజు, రంగు",
+   "color": "#a22963"
+  },
+  {
+   "id": "other",
+   "name": "More products",
+   "name_te": "ఇతర ఉత్పత్తులు",
+   "note": "",
+   "note_te": "",
+   "color": "#475861"
+  }
+ ],
+ "problems": [
+  {
+   "id": "sucking",
+   "name": "Sucking pests",
+   "name_te": "రసం పీల్చే పురుగులు"
+  },
+  {
+   "id": "caterpillar",
+   "name": "Caterpillars and borers",
+   "name_te": "గొంగళి, తొలిచే పురుగులు"
+  },
+  {
+   "id": "thrips",
+   "name": "Thrips",
+   "name_te": "తామర పురుగులు"
+  },
+  {
+   "id": "mites",
+   "name": "Mites",
+   "name_te": "నల్లి"
+  },
+  {
+   "id": "hopper",
+   "name": "Paddy hoppers",
+   "name_te": "వరి దోమ"
+  },
+  {
+   "id": "blast",
+   "name": "Paddy blast and sheath blight",
+   "name_te": "అగ్గి తెగులు, పాముపొడ"
+  },
+  {
+   "id": "leafspot",
+   "name": "Leaf spots",
+   "name_te": "ఆకు మచ్చలు"
+  },
+  {
+   "id": "powdery",
+   "name": "Powdery mildew",
+   "name_te": "బూడిద తెగులు"
+  },
+  {
+   "id": "downy",
+   "name": "Downy mildew and late blight",
+   "name_te": "బూజు తెగులు"
+  },
+  {
+   "id": "rootrot",
+   "name": "Root rot and wilt",
+   "name_te": "వేరు కుళ్ళు, ఎండు తెగులు"
+  },
+  {
+   "id": "nematodes",
+   "name": "Nematodes",
+   "name_te": "నులి పురుగులు"
+  },
+  {
+   "id": "weeds",
+   "name": "Weeds",
+   "name_te": "కలుపు"
+  },
+  {
+   "id": "yellow",
+   "name": "Yellow leaves",
+   "name_te": "పసుపు ఆకులు"
+  },
+  {
+   "id": "deficiency",
+   "name": "Nutrient shortage",
+   "name_te": "పోషక లోపం"
+  },
+  {
+   "id": "flowerdrop",
+   "name": "Flower drop",
+   "name_te": "పూత రాలడం"
+  },
+  {
+   "id": "fruitsize",
+   "name": "Small fruit",
+   "name_te": "చిన్న కాయలు"
+  },
+  {
+   "id": "fruitcolour",
+   "name": "Poor fruit colour",
+   "name_te": "కాయ రంగు"
+  },
+  {
+   "id": "roots",
+   "name": "Weak roots",
+   "name_te": "బలహీన వేర్లు"
+  },
+  {
+   "id": "soil",
+   "name": "Tired soil",
+   "name_te": "నేల సారం"
+  },
+  {
+   "id": "stress",
+   "name": "Heat and water stress",
+   "name_te": "ఎండ, నీటి ఒత్తిడి"
+  },
+  {
+   "id": "growth",
+   "name": "Slow growth",
+   "name_te": "నెమ్మది ఎదుగుదల"
+  },
+  {
+   "id": "spray",
+   "name": "Better spraying",
+   "name_te": "పిచికారీ మెరుగు"
+  },
+  {
+   "id": "drip",
+   "name": "Drip line care",
+   "name_te": "డ్రిప్ సంరక్షణ"
+  }
+ ],
+ "bestSellers": [
+  "zinc-pro",
+  "seaweed-powder-98",
+  "trichoderma-viride-5-billion",
+  "phospho-plus",
+  "cal-plus",
+  "humic-acid-flakes",
+  "chelated-ferrous-12",
+  "delipan-instant-dry-yeast"
+ ],
+ "homeFilms": [
+  "ramban",
+  "zinc-pro",
+  "trichoderma-viride-5-billion",
+  "stick-fast",
+  "greentrix",
+  "flower-booster",
+  "neem-oil-with-emulsifier",
+  "hydro-gel-balls",
+  "green-mida",
+  "vam-mycorrhiza-powder-2-billion",
+  "green-d",
+  "mango-star"
+ ],
+ "about": {
+  "since": "2018",
+  "customers": "1,000+",
+  "engineers": "100+",
+  "title": "We want no farmer to farm at a loss.",
+  "title_te": "ఏ రైతూ నష్టపోకూడదు. అదే మా లక్ష్యం.",
+  "text": "Rain and market prices are in nobody's hands. What you spend on inputs can come down, and that is our job: better products at reasonable prices, so every acre costs you less.",
+  "text_te": "వాన, మార్కెట్ ధర ఎవరి చేతిలో లేవు. కానీ పెట్టుబడి ఖర్చు తగ్గించవచ్చు. మంచి ఉత్పత్తులను సరసమైన ధరకు ఇచ్చి, ప్రతి ఎకరా ఖర్చు తగ్గించడమే మా పని.",
+  "thanks": "You are in the field before sunrise. You lose a crop and still sow the next one. All of us eat because of you. Thank you for trusting us with your land.",
+  "thanks_te": "తెల్లవారకముందే మీరు పొలంలో ఉంటారు. ఒక పంట పోయినా మళ్ళీ విత్తుతారు. మీ వల్లే మేమంతా తింటున్నాం. మీ నేలను మాకు నమ్మి అప్పగించినందుకు ధన్యవాదాలు."
+ },
+ "feedback": {
+  "uploadUrl": ""
+ }
+}

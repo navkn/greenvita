@@ -1,0 +1,6419 @@
+[
+ {
+  "id": "nutri-kit-200-l-full",
+  "name": "Nutri Kit 200 L Full",
+  "category": "kits",
+  "about": "Balanced for 200 litres, with extra growth regulators",
+  "helps": [
+   "growth",
+   "deficiency",
+   "flowerdrop"
+  ],
+  "keywords": [
+   "NUTRI KIT 200LT FULL",
+   "bundle",
+   "kit",
+   "కిట్",
+   "combo"
+  ],
+  "badge": "",
+  "variants": [
+   {
+    "sku": "BUN-1",
+    "size": "1 kit",
+    "price": 16600,
+    "image": ""
+   }
+  ],
+  "contents": [
+   {
+    "id": "chelated-boron-12",
+    "name": "Chelated Boron 12%",
+    "qty": "2 kg"
+   },
+   {
+    "id": "cal-plus",
+    "name": "Chelated Calcium 12%",
+    "qty": "2 kg"
+   },
+   {
+    "id": "chelated-ferrous-12",
+    "name": "Chelated Ferrous 12%",
+    "qty": "2 kg"
+   },
+   {
+    "id": "chelated-magnesium-6",
+    "name": "Chelated Magnesium 6%",
+    "qty": "2 kg"
+   },
+   {
+    "id": "chelated-manganese-12",
+    "name": "Chelated Manganese 12%",
+    "qty": "2 kg"
+   },
+   {
+    "id": "zinc-pro",
+    "name": "Chelated Zinc 12%",
+    "qty": "2 kg"
+   },
+   {
+    "id": "chelated-copper-12",
+    "name": "Chelated Copper 12%",
+    "qty": "1 kg"
+   },
+   {
+    "id": "molybdenum",
+    "name": "Molybdenum",
+    "qty": "500 g"
+   },
+   {
+    "id": "seaweed-powder-98",
+    "name": "Seaweed Powder 98%",
+    "qty": "2 kg"
+   },
+   {
+    "id": "humic-acid-flakes",
+    "name": "Humic Acid Flakes",
+    "qty": "2 kg"
+   },
+   {
+    "id": "fulvic-acid-potash-10",
+    "name": "Fulvic Acid + Potash 10%",
+    "qty": "2 kg"
+   },
+   {
+    "id": "amino-acid-80-pure-hydro-proteins-20",
+    "name": "Amino Acid 80% (Pure) + Hydro Proteins 20%",
+    "qty": "2 kg"
+   },
+   {
+    "id": "6-benzyl-adenine-6-ba",
+    "name": "6-Benzyl Adenine (6-BA)",
+    "qty": "200 g"
+   },
+   {
+    "id": "indole-butyric-acid-iba",
+    "name": "Indole Butyric Acid (IBA)",
+    "qty": "100 g"
+   },
+   {
+    "id": "natca-99",
+    "name": "NATCA 99%",
+    "qty": "200 g"
+   },
+   {
+    "id": "gibberellic-acid-90",
+    "name": "Gibberellic Acid 90%",
+    "qty": "100 g"
+   }
+  ],
+  "hidden": false,
+  "youtube": [
+   "fTN40xR1IJE"
+  ]
+ },
+ {
+  "id": "nutri-kit-200-l",
+  "name": "Nutri Kit 200 L",
+  "category": "kits",
+  "about": "Balanced for 200 litres",
+  "helps": [
+   "growth",
+   "deficiency",
+   "flowerdrop"
+  ],
+  "keywords": [
+   "NUTRI KIT 200LT",
+   "bundle",
+   "kit",
+   "కిట్",
+   "combo"
+  ],
+  "badge": "best",
+  "variants": [
+   {
+    "sku": "BUN-2",
+    "size": "1 kit",
+    "price": 14100,
+    "image": ""
+   }
+  ],
+  "contents": [
+   {
+    "id": "chelated-boron-12",
+    "name": "Chelated Boron 12%",
+    "qty": "2 kg"
+   },
+   {
+    "id": "cal-plus",
+    "name": "Chelated Calcium 12%",
+    "qty": "2 kg"
+   },
+   {
+    "id": "chelated-ferrous-12",
+    "name": "Chelated Ferrous 12%",
+    "qty": "2 kg"
+   },
+   {
+    "id": "chelated-magnesium-6",
+    "name": "Chelated Magnesium 6%",
+    "qty": "2 kg"
+   },
+   {
+    "id": "chelated-manganese-12",
+    "name": "Chelated Manganese 12%",
+    "qty": "2 kg"
+   },
+   {
+    "id": "zinc-pro",
+    "name": "Chelated Zinc 12%",
+    "qty": "2 kg"
+   },
+   {
+    "id": "chelated-copper-12",
+    "name": "Chelated Copper 12%",
+    "qty": "1 kg"
+   },
+   {
+    "id": "molybdenum",
+    "name": "Molybdenum",
+    "qty": "250 g"
+   },
+   {
+    "id": "seaweed-powder-98",
+    "name": "Seaweed Powder 98%",
+    "qty": "2 kg"
+   },
+   {
+    "id": "humic-acid-flakes",
+    "name": "Humic Acid Flakes",
+    "qty": "2 kg"
+   },
+   {
+    "id": "fulvic-acid-potash-10",
+    "name": "Fulvic Acid + Potash 10%",
+    "qty": "2 kg"
+   },
+   {
+    "id": "amino-acid-80-pure-hydro-proteins-20",
+    "name": "Amino Acid 80% (Pure) + Hydro Proteins 20%",
+    "qty": "2 kg"
+   },
+   {
+    "id": "6-benzyl-adenine-6-ba",
+    "name": "6-Benzyl Adenine (6-BA)",
+    "qty": "100 g"
+   },
+   {
+    "id": "indole-butyric-acid-iba",
+    "name": "Indole Butyric Acid (IBA)",
+    "qty": "100 g"
+   },
+   {
+    "id": "natca-99",
+    "name": "NATCA 99%",
+    "qty": "100 g"
+   },
+   {
+    "id": "gibberellic-acid-90",
+    "name": "Gibberellic Acid 90%",
+    "qty": "100 g"
+   }
+  ],
+  "hidden": false,
+  "youtube": [
+   "fTN40xR1IJE"
+  ]
+ },
+ {
+  "id": "nutri-kit-100-l",
+  "name": "Nutri Kit 100 L",
+  "category": "kits",
+  "about": "Balanced for 100 litres",
+  "helps": [
+   "growth",
+   "deficiency",
+   "flowerdrop"
+  ],
+  "keywords": [
+   "NUTRI KIT 100LT",
+   "bundle",
+   "kit",
+   "కిట్",
+   "combo"
+  ],
+  "badge": "",
+  "variants": [
+   {
+    "sku": "BUN-3",
+    "size": "1 kit",
+    "price": 8350,
+    "image": ""
+   }
+  ],
+  "contents": [
+   {
+    "id": "chelated-boron-12",
+    "name": "Chelated Boron 12%",
+    "qty": "1 kg"
+   },
+   {
+    "id": "cal-plus",
+    "name": "Chelated Calcium 12%",
+    "qty": "1 kg"
+   },
+   {
+    "id": "chelated-ferrous-12",
+    "name": "Chelated Ferrous 12%",
+    "qty": "1 kg"
+   },
+   {
+    "id": "chelated-magnesium-6",
+    "name": "Chelated Magnesium 6%",
+    "qty": "1 kg"
+   },
+   {
+    "id": "chelated-manganese-12",
+    "name": "Chelated Manganese 12%",
+    "qty": "1 kg"
+   },
+   {
+    "id": "zinc-pro",
+    "name": "Chelated Zinc 12%",
+    "qty": "1 kg"
+   },
+   {
+    "id": "chelated-copper-12",
+    "name": "Chelated Copper 12%",
+    "qty": "500 g"
+   },
+   {
+    "id": "molybdenum",
+    "name": "Molybdenum",
+    "qty": "250 g"
+   },
+   {
+    "id": "seaweed-powder-98",
+    "name": "Seaweed Powder 98%",
+    "qty": "1 kg"
+   },
+   {
+    "id": "humic-acid-flakes",
+    "name": "Humic Acid Flakes",
+    "qty": "1 kg"
+   },
+   {
+    "id": "fulvic-acid-potash-10",
+    "name": "Fulvic Acid + Potash 10%",
+    "qty": "1 kg"
+   },
+   {
+    "id": "amino-acid-80-pure-hydro-proteins-20",
+    "name": "Amino Acid 80% (Pure) + Hydro Proteins 20%",
+    "qty": "1 kg"
+   },
+   {
+    "id": "6-benzyl-adenine-6-ba",
+    "name": "6-Benzyl Adenine (6-BA)",
+    "qty": "100 g"
+   },
+   {
+    "id": "indole-butyric-acid-iba",
+    "name": "Indole Butyric Acid (IBA)",
+    "qty": "50 g"
+   },
+   {
+    "id": "natca-99",
+    "name": "NATCA 99%",
+    "qty": "100 g"
+   },
+   {
+    "id": "gibberellic-acid-90",
+    "name": "Gibberellic Acid 90%",
+    "qty": "50 g"
+   }
+  ],
+  "hidden": false,
+  "youtube": [
+   "fTN40xR1IJE"
+  ]
+ },
+ {
+  "id": "bacteria-kit",
+  "name": "Bacteria Kit",
+  "category": "kits",
+  "about": "Seven living soil bacteria for the root zone",
+  "helps": [
+   "growth",
+   "soil"
+  ],
+  "keywords": [
+   "BACTERIA KIT",
+   "bundle",
+   "kit",
+   "కిట్",
+   "combo"
+  ],
+  "badge": "",
+  "variants": [
+   {
+    "sku": "BUN-4",
+    "size": "1 kit",
+    "price": 2100,
+    "image": ""
+   }
+  ],
+  "contents": [
+   {
+    "id": "phorix",
+    "name": "PSB Phosphate Solubilizing Bacteria 5 Billion",
+    "qty": "1 kg"
+   },
+   {
+    "id": "kmb-potash-mobilizing-bacteria-5-billion",
+    "name": "KMB Potash Mobilizing Bacteria 5 Billion",
+    "qty": "1 kg"
+   },
+   {
+    "id": "zinc-bacteria-5-billion",
+    "name": "Zinc Bacteria 5 Billion",
+    "qty": "1 kg"
+   },
+   {
+    "id": "calcium-bacteria-5-billion",
+    "name": "Calcium Bacteria 5 Billion",
+    "qty": "1 kg"
+   },
+   {
+    "id": "iron-bacteria-5-billion",
+    "name": "Iron Bacteria 5 Billion",
+    "qty": "1 kg"
+   },
+   {
+    "id": "sulphur-bacteria-5-billion",
+    "name": "Sulphur Bacteria 5 Billion",
+    "qty": "1 kg"
+   },
+   {
+    "id": "silica-solubilizing-bacteria",
+    "name": "Silica Solubilizing Bacteria",
+    "qty": "1 L"
+   }
+  ],
+  "hidden": false,
+  "youtube": [
+   "Ha08hir3XAE"
+  ]
+ },
+ {
+  "id": "f-14-kit",
+  "name": "F-14 Kit",
+  "category": "kits",
+  "about": "Fourteen nutrients and stimulants in one set",
+  "helps": [
+   "growth",
+   "deficiency",
+   "flowerdrop"
+  ],
+  "keywords": [
+   "F-14",
+   "bundle",
+   "kit",
+   "కిట్",
+   "combo"
+  ],
+  "badge": "new",
+  "variants": [
+   {
+    "sku": "BUN-5",
+    "size": "1 kit",
+    "price": 9200,
+    "image": ""
+   }
+  ],
+  "contents": [
+   {
+    "id": "chelated-boron-12",
+    "name": "Chelated Boron 12%",
+    "qty": "2 kg"
+   },
+   {
+    "id": "cal-plus",
+    "name": "Chelated Calcium 12%",
+    "qty": "2 kg"
+   },
+   {
+    "id": "chelated-ferrous-12",
+    "name": "Chelated Ferrous 12%",
+    "qty": "2 kg"
+   },
+   {
+    "id": "chelated-magnesium-6",
+    "name": "Chelated Magnesium 6%",
+    "qty": "2 kg"
+   },
+   {
+    "id": "chelated-manganese-12",
+    "name": "Chelated Manganese 12%",
+    "qty": "2 kg"
+   },
+   {
+    "id": "zinc-pro",
+    "name": "Chelated Zinc 12%",
+    "qty": "2 kg"
+   },
+   {
+    "id": "chelated-copper-12",
+    "name": "Chelated Copper 12%",
+    "qty": "1 kg"
+   },
+   {
+    "id": "molybdenum",
+    "name": "Molybdenum",
+    "qty": "100 g"
+   },
+   {
+    "id": "seaweed-powder-98",
+    "name": "Seaweed Powder 98%",
+    "qty": "2 kg"
+   },
+   {
+    "id": "humic-acid-flakes",
+    "name": "Humic Acid Flakes",
+    "qty": "2 kg"
+   },
+   {
+    "id": "fulvic-acid-potash-10",
+    "name": "Fulvic Acid + Potash 10%",
+    "qty": "2 kg"
+   },
+   {
+    "id": "amino-acid-80-pure-hydro-proteins-20",
+    "name": "Amino Acid 80% (Pure) + Hydro Proteins 20%",
+    "qty": "2 kg"
+   },
+   {
+    "id": "gibpro",
+    "name": "Gibberellic Acid 0.001% (Vitamins)",
+    "qty": "2 L"
+   },
+   {
+    "id": "stick-fast",
+    "name": "Silicon Spreader",
+    "qty": "250 ml"
+   }
+  ],
+  "hidden": false,
+  "youtube": [
+   "OU2CfQkUcgI"
+  ]
+ },
+ {
+  "id": "azotobacter-5-billion",
+  "name": "Azotobacter 5 Billion",
+  "brand": "",
+  "formula": "",
+  "category": "bio",
+  "about": "Living nitrogen-fixing bacteria for the soil. They take nitrogen from the air and make it available around the roots.",
+  "helps": [
+   "soil",
+   "roots"
+  ],
+  "keywords": [
+   "AZOCTOBACTERIA 5 Billion 1KG",
+   "అజోటోబాక్టర్"
+  ],
+  "variants": [
+   {
+    "sku": "BIO-AZOC-1KG",
+    "size": "1 kg",
+    "price": 300,
+    "spray": [
+     2.0,
+     5.0,
+     "g"
+    ],
+    "soil": [
+     2.0,
+     2.0,
+     "kg"
+    ],
+    "image": "assets/img/p/BIO-AZOC-1KG.webp"
+   }
+  ],
+  "hidden": false
+ },
+ {
+  "id": "bacillus-subtilis-30-billion",
+  "name": "Bacillus Subtilis 30 Billion",
+  "brand": "",
+  "formula": "",
+  "category": "bio",
+  "about": "A living bio-fungicide. The bacteria settle on roots and leaves and compete with disease-causing fungi.",
+  "helps": [
+   "rootrot",
+   "leafspot"
+  ],
+  "keywords": [
+   "BS 30B",
+   "BASCILUS SUBTILIS 30 Billion 1KG"
+  ],
+  "variants": [
+   {
+    "sku": "BIO-BASC-30B-1KG",
+    "size": "1 kg",
+    "price": 800,
+    "spray": [
+     1.5,
+     2.5,
+     "g"
+    ],
+    "soil": [
+     1.5,
+     1.5,
+     "kg"
+    ],
+    "image": "assets/img/p/BIO-BASC-30B-1KG.webp"
+   }
+  ],
+  "hidden": false,
+  "youtube": [
+   "vWe4Bh2Ryr4"
+  ]
+ },
+ {
+  "id": "bacillus-subtilis-40-billion",
+  "name": "Bacillus Subtilis 40 Billion",
+  "brand": "",
+  "formula": "",
+  "category": "bio",
+  "about": "A living bio-fungicide. The bacteria settle on roots and leaves and compete with disease-causing fungi.",
+  "helps": [
+   "rootrot",
+   "leafspot"
+  ],
+  "keywords": [
+   "BS 40B",
+   "BASCILUS SUBTILIS 40 Billion 1KG"
+  ],
+  "variants": [
+   {
+    "sku": "BIO-BASC-40B-1KG",
+    "size": "1 kg",
+    "price": 1000,
+    "spray": [
+     1.5,
+     2.5,
+     "g"
+    ],
+    "soil": [
+     1.5,
+     1.5,
+     "kg"
+    ],
+    "image": "assets/img/p/BIO-BASC-40B-1KG.webp"
+   }
+  ],
+  "hidden": false
+ },
+ {
+  "id": "bacillus-subtilis-50-billion",
+  "name": "Bacillus Subtilis 50 Billion",
+  "brand": "",
+  "formula": "",
+  "category": "bio",
+  "about": "A living bio-fungicide. The bacteria settle on roots and leaves and compete with disease-causing fungi.",
+  "helps": [
+   "rootrot",
+   "leafspot"
+  ],
+  "keywords": [
+   "BS 50B",
+   "BASCILUS SUBTILIS 50 Billion 1KG"
+  ],
+  "variants": [
+   {
+    "sku": "BIO-BASC-50B-1KG",
+    "size": "1 kg",
+    "price": 1200,
+    "spray": [
+     1.5,
+     2.5,
+     "g"
+    ],
+    "soil": [
+     1.5,
+     1.5,
+     "kg"
+    ],
+    "image": "assets/img/p/BIO-BASC-50B-1KG.webp",
+    "drawn": true
+   }
+  ],
+  "hidden": false
+ },
+ {
+  "id": "calcium-bacteria-2-billion",
+  "name": "Calcium Bacteria 2 Billion",
+  "brand": "",
+  "formula": "",
+  "category": "bio",
+  "about": "Bacteria that help release calcium already locked in the soil so roots can take it up.",
+  "helps": [
+   "soil",
+   "deficiency"
+  ],
+  "keywords": [
+   "calciumB 1L",
+   "CALCIUM BACTERIA 2 Billion 1LT",
+   "కాల్షియం"
+  ],
+  "variants": [
+   {
+    "sku": "BIO-CALC-1LT",
+    "size": "1 L",
+    "price": 300,
+    "spray": [
+     2.0,
+     5.0,
+     "ml"
+    ],
+    "soil": [
+     2.0,
+     2.0,
+     "L"
+    ],
+    "image": "assets/img/p/BIO-CALC-1LT.webp"
+   }
+  ],
+  "hidden": false
+ },
+ {
+  "id": "calcium-bacteria-5-billion",
+  "name": "Calcium Bacteria 5 Billion",
+  "brand": "",
+  "formula": "",
+  "category": "bio",
+  "about": "Bacteria that help release calcium already locked in the soil so roots can take it up.",
+  "helps": [
+   "soil",
+   "deficiency"
+  ],
+  "keywords": [
+   "calciumB 1Kg",
+   "CALCIUM BACTERIA 5 Billion 1KG",
+   "కాల్షియం"
+  ],
+  "variants": [
+   {
+    "sku": "BIO-CALC-1KG",
+    "size": "1 kg",
+    "price": 300,
+    "spray": [
+     2.0,
+     5.0,
+     "g"
+    ],
+    "soil": [
+     2.0,
+     2.0,
+     "kg"
+    ],
+    "image": "assets/img/p/BIO-CALC-1KG.webp"
+   }
+  ],
+  "hidden": false
+ },
+ {
+  "id": "iron-bacteria-5-billion",
+  "name": "Iron Bacteria 5 Billion",
+  "brand": "",
+  "formula": "",
+  "category": "bio",
+  "about": "Bacteria that help turn soil iron into a form the plant can absorb.",
+  "helps": [
+   "soil",
+   "deficiency"
+  ],
+  "keywords": [
+   "IronB",
+   "IRON BACTERIA 5 Billion 1KG",
+   "ఐరన్",
+   "ఇనుము"
+  ],
+  "variants": [
+   {
+    "sku": "BIO-IRON-1KG",
+    "size": "1 kg",
+    "price": 300,
+    "spray": [
+     2.0,
+     5.0,
+     "g"
+    ],
+    "soil": [
+     2.0,
+     2.0,
+     "kg"
+    ],
+    "image": "assets/img/p/BIO-IRON-1KG.webp"
+   }
+  ],
+  "hidden": false
+ },
+ {
+  "id": "kmb-potash-mobilizing-bacteria-2-billion",
+  "name": "KMB Potash Mobilizing Bacteria 2 Billion",
+  "brand": "",
+  "formula": "",
+  "category": "bio",
+  "about": "Potash-mobilizing bacteria. They help release potassium held in the soil for the crop to use.",
+  "helps": [
+   "soil",
+   "fruitsize"
+  ],
+  "keywords": [
+   "KMB 1L",
+   "KMB 2 Billion 1LT",
+   "పొటాష్"
+  ],
+  "variants": [
+   {
+    "sku": "BIO-KMBB-1LT",
+    "size": "1 L",
+    "price": 300,
+    "spray": [
+     2.0,
+     5.0,
+     "ml"
+    ],
+    "soil": [
+     2.0,
+     2.0,
+     "L"
+    ],
+    "image": "assets/img/p/BIO-KMBB-1LT.webp"
+   }
+  ],
+  "hidden": false
+ },
+ {
+  "id": "kmb-potash-mobilizing-bacteria-5-billion",
+  "name": "KMB Potash Mobilizing Bacteria 5 Billion",
+  "brand": "",
+  "formula": "",
+  "category": "bio",
+  "about": "Potash-mobilizing bacteria. They help release potassium held in the soil for the crop to use.",
+  "helps": [
+   "soil",
+   "fruitsize"
+  ],
+  "keywords": [
+   "KMB 1KG",
+   "KMB 5 Billion 1KG",
+   "పొటాష్"
+  ],
+  "variants": [
+   {
+    "sku": "BIO-KMBB-1KG",
+    "size": "1 kg",
+    "price": 300,
+    "spray": [
+     2.0,
+     5.0,
+     "g"
+    ],
+    "soil": [
+     2.0,
+     2.0,
+     "kg"
+    ],
+    "image": "assets/img/p/BIO-KMBB-1KG.webp"
+   }
+  ],
+  "badge": "best",
+  "hidden": false
+ },
+ {
+  "id": "paecilomyces-2-billion",
+  "name": "Paecilomyces 2 Billion",
+  "brand": "",
+  "formula": "",
+  "category": "bio",
+  "about": "A beneficial fungus used against root-knot nematodes in the soil.",
+  "helps": [
+   "nematodes",
+   "roots"
+  ],
+  "keywords": [
+   "Pacilo 2b",
+   "PAECILOMYCES 2 Billion 1LT"
+  ],
+  "variants": [
+   {
+    "sku": "BIO-PAEC-1LT",
+    "size": "1 L",
+    "price": 300,
+    "spray": [
+     2.0,
+     5.0,
+     "ml"
+    ],
+    "soil": [
+     2.0,
+     2.0,
+     "L"
+    ],
+    "image": "assets/img/p/BIO-PAEC-1LT.webp"
+   }
+  ],
+  "hidden": false
+ },
+ {
+  "id": "paecilomyces-5-billion",
+  "name": "Paecilomyces 5 Billion",
+  "brand": "",
+  "formula": "",
+  "category": "bio",
+  "about": "A beneficial fungus used against root-knot nematodes in the soil.",
+  "helps": [
+   "nematodes",
+   "roots"
+  ],
+  "keywords": [
+   "Pacilo 5b",
+   "PAECILOMYCES 5 Billion 1KG"
+  ],
+  "variants": [
+   {
+    "sku": "BIO-PAEC-1KG",
+    "size": "1 kg",
+    "price": 350,
+    "spray": [
+     2.0,
+     5.0,
+     "g"
+    ],
+    "soil": [
+     2.0,
+     2.0,
+     "kg"
+    ],
+    "image": "assets/img/p/BIO-PAEC-1KG.webp"
+   }
+  ],
+  "hidden": false
+ },
+ {
+  "id": "psb-phosphate-solubilizing-bacteria-2-billion",
+  "name": "PSB Phosphate Solubilizing Bacteria 2 Billion",
+  "brand": "",
+  "formula": "",
+  "category": "bio",
+  "about": "Phosphate-solubilizing bacteria. They help free phosphorus that is fixed in the soil.",
+  "helps": [
+   "soil",
+   "roots"
+  ],
+  "keywords": [
+   "PSB 1L",
+   "PSB 2 Billion 1LT",
+   "fosfo",
+   "భాస్వరం",
+   "ఫాస్ఫరస్"
+  ],
+  "variants": [
+   {
+    "sku": "BIO-PSBB-1LT",
+    "size": "1 L",
+    "price": 300,
+    "spray": [
+     2.0,
+     5.0,
+     "ml"
+    ],
+    "soil": [
+     2.0,
+     2.0,
+     "L"
+    ],
+    "image": "assets/img/p/BIO-PSBB-1LT.webp"
+   }
+  ],
+  "hidden": false
+ },
+ {
+  "id": "phorix",
+  "name": "Phorix",
+  "brand": "Phorix",
+  "formula": "PSB Phosphate Solubilizing Bacteria 5 Billion",
+  "category": "bio",
+  "about": "Phosphate-solubilizing bacteria. They help free phosphorus that is fixed in the soil.",
+  "helps": [
+   "soil",
+   "roots"
+  ],
+  "keywords": [
+   "PSB 1KG",
+   "PSB 5 Billion 1KG",
+   "fosfo",
+   "భాస్వరం",
+   "ఫాస్ఫరస్"
+  ],
+  "variants": [
+   {
+    "sku": "BIO-PSBB-1KG",
+    "size": "1 kg",
+    "price": 300,
+    "spray": [
+     2.0,
+     5.0,
+     "g"
+    ],
+    "soil": [
+     2.0,
+     2.0,
+     "kg"
+    ],
+    "image": "assets/img/p/BIO-PSBB-1KG.webp"
+   }
+  ],
+  "badge": "best",
+  "hidden": false
+ },
+ {
+  "id": "pseudomonas-2-billion",
+  "name": "Pseudomonas 2 Billion",
+  "brand": "",
+  "formula": "",
+  "category": "bio",
+  "about": "A bio-fungicide bacterium for seed, soil and spray use against root and leaf diseases.",
+  "helps": [
+   "rootrot",
+   "leafspot"
+  ],
+  "keywords": [
+   "PSUEDOMONAS 2 Billion 1LT",
+   "sudomonas",
+   "psuedomonas",
+   "సూడోమోనాస్"
+  ],
+  "variants": [
+   {
+    "sku": "BIO-PSUE-1LT",
+    "size": "1 L",
+    "price": 300,
+    "spray": [
+     2.0,
+     5.0,
+     "ml"
+    ],
+    "soil": [
+     2.0,
+     2.0,
+     "L"
+    ],
+    "image": "assets/img/p/BIO-PSUE-1LT.webp"
+   }
+  ],
+  "hidden": false
+ },
+ {
+  "id": "pseudomonas-5-billion",
+  "name": "Pseudomonas 5 Billion",
+  "brand": "",
+  "formula": "",
+  "category": "bio",
+  "about": "A bio-fungicide bacterium for seed, soil and spray use against root and leaf diseases.",
+  "helps": [
+   "rootrot",
+   "leafspot"
+  ],
+  "keywords": [
+   "PSUEDOMONAS 5 Billion 1KG",
+   "sudomonas",
+   "psuedomonas",
+   "సూడోమోనాస్"
+  ],
+  "variants": [
+   {
+    "sku": "BIO-PSUE-1KG",
+    "size": "1 kg",
+    "price": 300,
+    "spray": [
+     2.0,
+     5.0,
+     "g"
+    ],
+    "soil": [
+     2.0,
+     2.0,
+     "kg"
+    ],
+    "image": "assets/img/p/BIO-PSUE-1KG.webp"
+   }
+  ],
+  "hidden": false,
+  "youtube": [
+   "yqyM43Osa_Q"
+  ]
+ },
+ {
+  "id": "silica-solubilizing-bacteria",
+  "name": "Silica Solubilizing Bacteria",
+  "brand": "",
+  "formula": "",
+  "category": "bio",
+  "about": "Bacteria that help release silica in the soil, which strengthens stems and leaves.",
+  "helps": [
+   "soil",
+   "stress"
+  ],
+  "keywords": [
+   "SILICA SOLUBULIZING BACTERIA 1LT"
+  ],
+  "variants": [
+   {
+    "sku": "BIO-SILI-1LT",
+    "size": "1 L",
+    "price": 300,
+    "spray": [
+     2.0,
+     5.0,
+     "ml"
+    ],
+    "soil": [
+     2.0,
+     2.0,
+     "L"
+    ],
+    "image": "assets/img/p/BIO-SILI-1LT.webp"
+   }
+  ],
+  "hidden": false
+ },
+ {
+  "id": "sulphur-bacteria-5-billion",
+  "name": "Sulphur Bacteria 5 Billion",
+  "brand": "",
+  "formula": "",
+  "category": "bio",
+  "about": "Bacteria that convert soil sulphur into sulphate, the form plants can use.",
+  "helps": [
+   "soil",
+   "deficiency"
+  ],
+  "keywords": [
+   "SulphurB",
+   "SULPHUR BACTERIA 5 Billion 1KG",
+   "sulfur",
+   "గంధకం",
+   "సల్ఫర్"
+  ],
+  "variants": [
+   {
+    "sku": "BIO-SULP-1KG",
+    "size": "1 kg",
+    "price": 300,
+    "spray": [
+     2.0,
+     5.0,
+     "g"
+    ],
+    "soil": [
+     2.0,
+     2.0,
+     "kg"
+    ],
+    "image": "assets/img/p/BIO-SULP-1KG.webp"
+   }
+  ],
+  "hidden": false
+ },
+ {
+  "id": "trichoderma-viride-5-billion",
+  "name": "Trichoderma Viride 5 Billion",
+  "brand": "",
+  "formula": "",
+  "category": "bio",
+  "about": "A beneficial fungus for the root zone, widely used against wilt, damping-off and root rot.",
+  "helps": [
+   "rootrot",
+   "soil"
+  ],
+  "keywords": [
+   "TRICHODERMA VIRIDE 5 Billion 1KG",
+   "trico",
+   "tricho",
+   "tricoderma",
+   "ట్రైకోడెర్మా"
+  ],
+  "variants": [
+   {
+    "sku": "BIO-TRAI-1KG",
+    "size": "1 kg",
+    "price": 300,
+    "spray": [
+     2.0,
+     5.0,
+     "g"
+    ],
+    "soil": [
+     2.0,
+     2.0,
+     "kg"
+    ],
+    "image": "assets/img/p/BIO-TRAI-1KG.webp"
+   }
+  ],
+  "badge": "best",
+  "hidden": false,
+  "youtube": [
+   "bFYhqGMVuJE"
+  ]
+ },
+ {
+  "id": "trichoderma-viride-2-billion",
+  "name": "Trichoderma Viride 2 Billion",
+  "brand": "",
+  "formula": "",
+  "category": "bio",
+  "about": "A beneficial fungus for the root zone, widely used against wilt, damping-off and root rot.",
+  "helps": [
+   "rootrot",
+   "soil"
+  ],
+  "keywords": [
+   "TRICHODERMA VIRIDE 2 Billion 1LT",
+   "trico",
+   "tricho",
+   "tricoderma",
+   "ట్రైకోడెర్మా"
+  ],
+  "variants": [
+   {
+    "sku": "BIO-TRCI-1LT",
+    "size": "1 L",
+    "price": 300,
+    "spray": [
+     2.0,
+     5.0,
+     "ml"
+    ],
+    "soil": [
+     2.0,
+     2.0,
+     "L"
+    ],
+    "image": "assets/img/p/BIO-TRCI-1LT.webp"
+   }
+  ],
+  "hidden": false
+ },
+ {
+  "id": "vam-mycorrhiza-powder-5-billion",
+  "name": "VAM Mycorrhiza Powder 5 Billion",
+  "brand": "",
+  "formula": "",
+  "category": "bio",
+  "about": "Mycorrhiza that grows with the roots and extends their reach for water and phosphorus.",
+  "helps": [
+   "roots",
+   "soil"
+  ],
+  "keywords": [
+   "VAM - POWDER 5 Billion 1KG",
+   "వామ్"
+  ],
+  "variants": [
+   {
+    "sku": "BIO-VAMP-1KG",
+    "size": "1 kg",
+    "price": 300,
+    "spray": null,
+    "soil": [
+     2.0,
+     2.0,
+     "kg"
+    ],
+    "image": "assets/img/p/BIO-VAMP-1KG.webp",
+    "drawn": true
+   }
+  ],
+  "hidden": false
+ },
+ {
+  "id": "vam-mycorrhiza-powder-2-billion",
+  "name": "VAM Mycorrhiza Powder 2 Billion",
+  "brand": "",
+  "formula": "",
+  "category": "bio",
+  "about": "Mycorrhiza that grows with the roots and extends their reach for water and phosphorus.",
+  "helps": [
+   "roots",
+   "soil"
+  ],
+  "keywords": [
+   "VAM - POWDER 2 Billion 1KG",
+   "వామ్"
+  ],
+  "variants": [
+   {
+    "sku": "BIO-VAMP-2B-1KG",
+    "size": "1 kg",
+    "price": 180,
+    "spray": null,
+    "soil": [
+     2.0,
+     2.0,
+     "kg"
+    ],
+    "image": "assets/img/p/BIO-VAMP-2B-1KG.webp"
+   }
+  ],
+  "hidden": false
+ },
+ {
+  "id": "all-expert",
+  "name": "All Expert",
+  "brand": "All Expert",
+  "formula": "Verticillium Lecanii + Beauveria Bassiana + Metarhizium Anisopilae 2 Billion",
+  "category": "bio",
+  "about": "Three beneficial fungi in one bottle, used against sucking pests, caterpillars and soil grubs.",
+  "helps": [
+   "sucking",
+   "caterpillar"
+  ],
+  "keywords": [
+   "All Expert",
+   "VERTICILIUM LECANII + BEAUVERIA BASSIANA + METARHIZIUM ANISOPILAE 2 Billion 1LT"
+  ],
+  "variants": [
+   {
+    "sku": "BIO-VEBE-ALL-1LT",
+    "size": "1 L",
+    "price": 500,
+    "spray": [
+     2.0,
+     5.0,
+     "ml"
+    ],
+    "soil": [
+     2.0,
+     2.0,
+     "L"
+    ],
+    "image": "assets/img/p/BIO-VEBE-ALL-1LT.webp"
+   }
+  ],
+  "hidden": false
+ },
+ {
+  "id": "zinc-bacteria-5-billion",
+  "name": "Zinc Bacteria 5 Billion",
+  "brand": "",
+  "formula": "",
+  "category": "bio",
+  "about": "Zinc-solubilizing bacteria. They help release zinc that is fixed in the soil.",
+  "helps": [
+   "soil",
+   "deficiency"
+  ],
+  "keywords": [
+   "zsb",
+   "ZINC BACTERIA 5 Billion 1KG",
+   "jinc",
+   "జింక్"
+  ],
+  "variants": [
+   {
+    "sku": "BIO-ZINC-1KG",
+    "size": "1 kg",
+    "price": 300,
+    "spray": [
+     2.0,
+     5.0,
+     "g"
+    ],
+    "soil": [
+     2.0,
+     2.0,
+     "kg"
+    ],
+    "image": "assets/img/p/BIO-ZINC-1KG.webp"
+   }
+  ],
+  "hidden": false
+ },
+ {
+  "id": "delipan-instant-dry-yeast",
+  "name": "Delipan Instant Dry Yeast",
+  "brand": "",
+  "formula": "",
+  "category": "bio",
+  "about": "Instant dry yeast, commonly used with jaggery to prepare on-farm microbial cultures.",
+  "helps": [
+   "soil"
+  ],
+  "keywords": [
+   "Yeast",
+   "East",
+   "DELIPAN INSTANT DRY YEAST",
+   "ఈస్ట్"
+  ],
+  "variants": [
+   {
+    "sku": "GEN-DEL-1KG",
+    "size": "1 kg",
+    "price": 500,
+    "spray": null,
+    "soil": null,
+    "image": "assets/img/p/GEN-DEL-1KG.webp"
+   }
+  ],
+  "badge": "best",
+  "hidden": false
+ },
+ {
+  "id": "green-gold",
+  "name": "Green Gold",
+  "brand": "Green Gold",
+  "formula": "Azoxystrobin 11% + Tebuconazole 18.3% SC",
+  "category": "fungicides",
+  "about": "Two systemic fungicides together, for leaf spots, blights and powdery mildew.",
+  "helps": [
+   "leafspot",
+   "powdery",
+   "blast"
+  ],
+  "keywords": [
+   "Green Gold",
+   "AZOXYSTROBIN 11% + TEBUCONAZOLE 18.3% SC 1LT",
+   "GreenGold"
+  ],
+  "variants": [
+   {
+    "sku": "FUN-AZTE-GRE-1LT",
+    "size": "1 L",
+    "price": 1400,
+    "spray": [
+     0.5,
+     1.5,
+     "ml"
+    ],
+    "soil": null,
+    "image": "assets/img/p/FUN-AZTE-GRE-1LT.webp"
+   }
+  ],
+  "hidden": false
+ },
+ {
+  "id": "greentrix",
+  "name": "Greentrix",
+  "brand": "Greentrix",
+  "formula": "Azoxystrobin 16.7% + Tricyclazole 33.3% SC",
+  "category": "fungicides",
+  "about": "A fungicide combination used mainly in paddy against blast and sheath blight.",
+  "helps": [
+   "blast"
+  ],
+  "keywords": [
+   "Green Trix",
+   "AZOXYSTROBIN 16.7% + TRICYCLAZOLE 33.3% SC 1LT",
+   "GreenTrix"
+  ],
+  "variants": [
+   {
+    "sku": "FUN-AZTR-GRE-1LT",
+    "size": "1 L",
+    "price": 1800,
+    "spray": [
+     1.0,
+     1.0,
+     "ml"
+    ],
+    "soil": null,
+    "image": "assets/img/p/FUN-AZTR-GRE-1LT.webp"
+   }
+  ],
+  "hidden": false
+ },
+ {
+  "id": "green-diamond",
+  "name": "Green Diamond",
+  "brand": "Green Diamond",
+  "formula": "Azoxystrobin 18.2% + Difenoconazole 11.4% SC",
+  "category": "fungicides",
+  "about": "Broad-spectrum systemic fungicide combination for leaf spots, blights and mildew.",
+  "helps": [
+   "leafspot",
+   "powdery",
+   "blast"
+  ],
+  "keywords": [
+   "GreenDiamond",
+   "AZOXYSTROBIN 18.2% + DIFENACONZOLE 11.4% SC 1LT"
+  ],
+  "variants": [
+   {
+    "sku": "FUN-AZDI-GRE-1LT",
+    "size": "1 L",
+    "price": 1600,
+    "spray": [
+     0.5,
+     1.5,
+     "ml"
+    ],
+    "soil": null,
+    "image": "assets/img/p/FUN-AZDI-GRE-1LT.webp"
+   }
+  ],
+  "hidden": false
+ },
+ {
+  "id": "greenzoxy",
+  "name": "Greenzoxy",
+  "brand": "Greenzoxy",
+  "formula": "Azoxystrobin 23% SC",
+  "category": "fungicides",
+  "about": "Broad-spectrum fungicide that moves within the leaf. Used against mildews and blights.",
+  "helps": [
+   "downy",
+   "powdery",
+   "leafspot"
+  ],
+  "keywords": [
+   "Greenzoxy",
+   "AZOXYSTROBIN 23% SC 1LT"
+  ],
+  "variants": [
+   {
+    "sku": "FUN-AZOX-GRE-1LT",
+    "size": "1 L",
+    "price": 1600,
+    "spray": [
+     0.5,
+     1.5,
+     "ml"
+    ],
+    "soil": null,
+    "image": "assets/img/p/FUN-AZOX-GRE-1LT.webp"
+   }
+  ],
+  "hidden": false
+ },
+ {
+  "id": "fungi-clean",
+  "name": "Fungi Clean",
+  "brand": "Fungi Clean",
+  "formula": "Captan 70% + Hexaconazole 5% WP",
+  "category": "fungicides",
+  "about": "Contact plus systemic fungicide for leaf spots, damping-off and powdery mildew.",
+  "helps": [
+   "leafspot",
+   "rootrot",
+   "powdery"
+  ],
+  "keywords": [
+   "CAPTAN 70% + HEXACONAZOLE 5% WP 1KG",
+   "Fungi Clean"
+  ],
+  "variants": [
+   {
+    "sku": "FUN-CAHE-FUN-1KG",
+    "size": "1 kg",
+    "price": 1000,
+    "spray": [
+     0.5,
+     2.0,
+     "g"
+    ],
+    "soil": null,
+    "image": "assets/img/p/FUN-CAHE-FUN-1KG.webp"
+   }
+  ],
+  "hidden": false
+ },
+ {
+  "id": "well-safe",
+  "name": "Well-Safe",
+  "brand": "Well-Safe",
+  "formula": "Carbendazim 12% + Mancozeb 63% WP",
+  "category": "fungicides",
+  "about": "Systemic and contact fungicide together. A common choice for leaf spots, blast and blight.",
+  "helps": [
+   "leafspot",
+   "blast"
+  ],
+  "keywords": [
+   "CARBENDAZIM 12% + MANCOZEB 63%WP 1KG",
+   "WellSafe"
+  ],
+  "variants": [
+   {
+    "sku": "FUN-CAMA-WEL-1KG",
+    "size": "1 kg",
+    "price": 450,
+    "spray": [
+     1.0,
+     2.5,
+     "g"
+    ],
+    "soil": null,
+    "image": "assets/img/p/FUN-CAMA-WEL-1KG.webp"
+   }
+  ],
+  "hidden": false
+ },
+ {
+  "id": "susafe",
+  "name": "Susafe",
+  "brand": "Susafe",
+  "formula": "Carbendazim 12% + Mancozeb 63% WP",
+  "category": "fungicides",
+  "about": "Systemic and contact fungicide together. A common choice for leaf spots, blast and blight.",
+  "helps": [
+   "leafspot",
+   "blast"
+  ],
+  "keywords": [
+   "CARBENDAZIM 12% + MANCOZEB 63%WP 1KG",
+   "SuSafe"
+  ],
+  "variants": [
+   {
+    "sku": "FUN-CAMA-SUS-1KG",
+    "size": "1 kg",
+    "price": 500,
+    "spray": [
+     1.0,
+     2.5,
+     "g"
+    ],
+    "soil": null,
+    "image": "assets/img/p/FUN-CAMA-SUS-1KG.webp"
+   }
+  ],
+  "hidden": false
+ },
+ {
+  "id": "carwell",
+  "name": "Carwell",
+  "brand": "Carwell",
+  "formula": "Carbendazim 50% WP",
+  "category": "fungicides",
+  "about": "Systemic fungicide used as a spray, seed treatment or soil drench.",
+  "helps": [
+   "leafspot",
+   "rootrot",
+   "blast"
+  ],
+  "keywords": [
+   "CARBENDAZIM 50% WP 1KG",
+   "Carewell"
+  ],
+  "variants": [
+   {
+    "sku": "FUN-CARB-CAR-1KG",
+    "size": "1 kg",
+    "price": 500,
+    "spray": [
+     1.0,
+     2.0,
+     "g"
+    ],
+    "soil": null,
+    "image": "assets/img/p/FUN-CARB-CAR-1KG.webp"
+   }
+  ],
+  "hidden": false
+ },
+ {
+  "id": "blue-stuff",
+  "name": "Blue Stuff",
+  "brand": "Blue Stuff",
+  "formula": "Copper Oxychloride 50% WP",
+  "category": "fungicides",
+  "about": "Protective copper fungicide used against fungal and bacterial leaf spots and blights.",
+  "helps": [
+   "leafspot",
+   "downy"
+  ],
+  "keywords": [
+   "COPPER OXYCHLORIDE 50% WP 1KG",
+   "BlueStuff",
+   "కాపర్",
+   "రాగి"
+  ],
+  "variants": [
+   {
+    "sku": "FUN-COPP-BLU-1KG",
+    "size": "1 kg",
+    "price": 600,
+    "spray": [
+     1.0,
+     3.0,
+     "g"
+    ],
+    "soil": null,
+    "image": "assets/img/p/FUN-COPP-BLU-1KG.webp"
+   }
+  ],
+  "hidden": false
+ },
+ {
+  "id": "copper-sulphate-crystals-24",
+  "name": "Copper Sulphate Crystals 24%",
+  "brand": "",
+  "formula": "",
+  "category": "fungicides",
+  "about": "Copper sulphate crystals, the base for preparing Bordeaux mixture.",
+  "helps": [
+   "leafspot",
+   "downy"
+  ],
+  "keywords": [
+   "COPPER SULPHATE CRYSTAL POWDER 24% 1KG",
+   "కాపర్",
+   "రాగి"
+  ],
+  "variants": [
+   {
+    "sku": "FUN-COPP-1KG",
+    "size": "1 kg",
+    "price": 350,
+    "spray": [
+     1.0,
+     3.0,
+     "g"
+    ],
+    "soil": null,
+    "image": "assets/img/p/FUN-COPP-1KG.webp"
+   }
+  ],
+  "hidden": false
+ },
+ {
+  "id": "fungi-stop",
+  "name": "Fungi Stop",
+  "brand": "Fungi Stop",
+  "formula": "Difenoconazole 25% EC",
+  "category": "fungicides",
+  "about": "Systemic triazole fungicide for scab, leaf spots and powdery mildew.",
+  "helps": [
+   "leafspot",
+   "powdery"
+  ],
+  "keywords": [
+   "DIFENACONAZOLE 25% EC 1LT",
+   "Fungi stop"
+  ],
+  "variants": [
+   {
+    "sku": "FUN-DIFE-FUN-1LT",
+    "size": "1 L",
+    "price": 1000,
+    "spray": [
+     1.0,
+     2.5,
+     "g"
+    ],
+    "soil": null,
+    "image": "assets/img/p/FUN-DIFE-FUN-1LT.webp",
+    "drawn": true
+   }
+  ],
+  "hidden": false
+ },
+ {
+  "id": "noor",
+  "name": "Noor",
+  "brand": "Noor",
+  "formula": "Dodine 65% WP",
+  "category": "fungicides",
+  "about": "Protective fungicide best known for use against apple scab and leaf spots.",
+  "helps": [
+   "leafspot"
+  ],
+  "keywords": [
+   "Noor",
+   "DODAINE 65% NOOR FUNGICIDE 1KG"
+  ],
+  "variants": [
+   {
+    "sku": "FUN-DODA-1KG",
+    "size": "1 kg",
+    "price": 1900,
+    "spray": [
+     0.5,
+     1.0,
+     "g"
+    ],
+    "soil": null,
+    "image": "assets/img/p/FUN-DODA-1KG.webp"
+   }
+  ],
+  "hidden": false
+ },
+ {
+  "id": "green-taf",
+  "name": "Green Taf",
+  "brand": "Green Taf",
+  "formula": "Hexaconazole 5% SC",
+  "category": "fungicides",
+  "about": "Systemic triazole fungicide used against sheath blight, powdery mildew and rusts.",
+  "helps": [
+   "powdery",
+   "blast",
+   "leafspot"
+  ],
+  "keywords": [
+   "HEXACONAZOLE 5% SC 1LT",
+   "Greentaf"
+  ],
+  "variants": [
+   {
+    "sku": "FUN-HEXA-GRE-1LT",
+    "size": "1 L",
+    "price": 300,
+    "spray": [
+     1.0,
+     3.0,
+     "ml"
+    ],
+    "soil": null,
+    "image": "assets/img/p/FUN-HEXA-GRE-1LT.webp"
+   }
+  ],
+  "hidden": false
+ },
+ {
+  "id": "cure-75",
+  "name": "Cure 75",
+  "brand": "Cure 75",
+  "formula": "Hexaconazole 75% WG",
+  "category": "fungicides",
+  "about": "Systemic triazole fungicide used against sheath blight, powdery mildew and rusts.",
+  "helps": [
+   "powdery",
+   "blast",
+   "leafspot"
+  ],
+  "keywords": [
+   "Cure75",
+   "HEXACONAZOLE 75% WG 1LT"
+  ],
+  "variants": [
+   {
+    "sku": "FUN-HEXA-CUR-1LT",
+    "size": "1 kg",
+    "price": 1400,
+    "spray": [
+     1.0,
+     3.0,
+     "ml"
+    ],
+    "soil": null,
+    "image": "assets/img/p/FUN-HEXA-CUR-1LT.webp"
+   }
+  ],
+  "hidden": false
+ },
+ {
+  "id": "oxipure",
+  "name": "Oxipure",
+  "brand": "Oxipure",
+  "formula": "Hydrogen Peroxide 50% + Nano Silver",
+  "category": "fungicides",
+  "about": "Hydrogen peroxide with silver, used to clean drip lines, water tanks and farm surfaces.",
+  "helps": [
+   "drip"
+  ],
+  "keywords": [
+   "H20 1kg",
+   "Nano Sil",
+   "HYDROGEN PEROXIDE 50 % + NANO SILVER 1LT",
+   "H20 5kg",
+   "Nano Sil 5kg",
+   "HYDROGEN PEROXIDE 50 % + NANO SILVER 5LT"
+  ],
+  "variants": [
+   {
+    "sku": "FUN-HYNA-1LT",
+    "size": "1 L",
+    "price": 350,
+    "spray": null,
+    "soil": null,
+    "image": "assets/img/p/FUN-HYNA-1LT.webp",
+    "drawn": true
+   },
+   {
+    "sku": "FUN-HYNA-5LT",
+    "size": "5 L",
+    "price": 1500,
+    "spray": null,
+    "soil": null,
+    "image": "assets/img/p/FUN-HYNA-5LT.webp"
+   }
+  ],
+  "hidden": false
+ },
+ {
+  "id": "c-zeb",
+  "name": "C-Zeb",
+  "brand": "C-Zeb",
+  "formula": "Mancozeb 75% WP",
+  "category": "fungicides",
+  "about": "Contact fungicide that forms a protective cover on the leaf. Used against blights and leaf spots.",
+  "helps": [
+   "leafspot",
+   "downy"
+  ],
+  "keywords": [
+   "MANCOZEB 75% WP 1KG",
+   "C-ZEB"
+  ],
+  "variants": [
+   {
+    "sku": "FUN-MANC-CZE-1KG",
+    "size": "1 kg",
+    "price": 400,
+    "spray": [
+     1.0,
+     2.5,
+     "g"
+    ],
+    "soil": null,
+    "image": "assets/img/p/FUN-MANC-CZE-1KG.webp"
+   }
+  ],
+  "hidden": false
+ },
+ {
+  "id": "blaster",
+  "name": "Blaster",
+  "brand": "Blaster",
+  "formula": "Metalaxyl 8% + Mancozeb 64% WP",
+  "category": "fungicides",
+  "about": "Systemic plus contact fungicide for downy mildew, late blight and damping-off.",
+  "helps": [
+   "downy",
+   "rootrot"
+  ],
+  "keywords": [
+   "METALAXYL 8% + MANCOZEB 64% WP 1KG",
+   "Blaster"
+  ],
+  "variants": [
+   {
+    "sku": "FUN-MEMA-BLA-1KG",
+    "size": "1 kg",
+    "price": 750,
+    "spray": [
+     1.0,
+     2.0,
+     "g"
+    ],
+    "soil": null,
+    "image": "assets/img/p/FUN-MEMA-BLA-1KG.webp"
+   }
+  ],
+  "hidden": false
+ },
+ {
+  "id": "myclobutanil-10-wp",
+  "name": "Myclobutanil 10% WP",
+  "brand": "",
+  "formula": "",
+  "category": "fungicides",
+  "about": "Systemic fungicide used against powdery mildew, scab and rust.",
+  "helps": [
+   "powdery",
+   "leafspot"
+  ],
+  "keywords": [
+   "MYCLOBUTANIL 10%WP 1KG"
+  ],
+  "variants": [
+   {
+    "sku": "FUN-MYCL-1KG",
+    "size": "1 kg",
+    "price": 1200,
+    "spray": [
+     1.0,
+     2.0,
+     "g"
+    ],
+    "soil": null,
+    "image": "assets/img/p/FUN-MYCL-1KG.webp"
+   }
+  ],
+  "hidden": false
+ },
+ {
+  "id": "telescope",
+  "name": "Telescope",
+  "brand": "Telescope",
+  "formula": "Picoxystrobin 22.52% SC",
+  "category": "fungicides",
+  "about": "Strobilurin fungicide with preventive and curative action on leaf diseases.",
+  "helps": [
+   "leafspot",
+   "downy"
+  ],
+  "keywords": [
+   "PICOXYSTROBIN 22.52% SC 1LT",
+   "Telescope"
+  ],
+  "variants": [
+   {
+    "sku": "PEST-TELE-TEL-1LT",
+    "size": "1 L",
+    "price": 2000,
+    "spray": null,
+    "soil": null,
+    "image": "assets/img/p/PEST-TELE-TEL-1LT.webp",
+    "drawn": true
+   }
+  ],
+  "hidden": false
+ },
+ {
+  "id": "seltose",
+  "name": "Seltose",
+  "brand": "Seltose",
+  "formula": "Propiconazole 13.9% + Difenoconazole 13.9% EC",
+  "category": "fungicides",
+  "about": "Two systemic triazoles for leaf spots, sheath blight and dirty panicle in paddy.",
+  "helps": [
+   "blast",
+   "leafspot"
+  ],
+  "keywords": [
+   "Seltose",
+   "PROPICONAZOLE 13.9% + DIFENOCONAZOLE 13.9% EC 1LT"
+  ],
+  "variants": [
+   {
+    "sku": "FUN-PRDI-SEL-1LT",
+    "size": "1 L",
+    "price": 1100,
+    "spray": [
+     1.0,
+     2.0,
+     "ml"
+    ],
+    "soil": null,
+    "image": "assets/img/p/FUN-PRDI-SEL-1LT.webp"
+   }
+  ],
+  "hidden": false
+ },
+ {
+  "id": "runner",
+  "name": "Runner",
+  "brand": "Runner",
+  "formula": "Propiconazole 25% EC",
+  "category": "fungicides",
+  "about": "Systemic triazole fungicide used against rusts, leaf spots and sheath blight.",
+  "helps": [
+   "leafspot",
+   "blast"
+  ],
+  "keywords": [
+   "Runner",
+   "PROPICONAZOLE 25%EC 1LT"
+  ],
+  "variants": [
+   {
+    "sku": "FUN-PROP-RUN-1LT",
+    "size": "1 L",
+    "price": 1000,
+    "spray": [
+     1.0,
+     2.0,
+     "ml"
+    ],
+    "soil": null,
+    "image": "assets/img/p/FUN-PROP-RUN-1LT.webp"
+   }
+  ],
+  "hidden": false
+ },
+ {
+  "id": "propi-25",
+  "name": "Propi-25",
+  "brand": "Propi-25",
+  "formula": "Propiconazole 25% EC",
+  "category": "fungicides",
+  "about": "Systemic triazole fungicide used against rusts, leaf spots and sheath blight.",
+  "helps": [
+   "leafspot",
+   "blast"
+  ],
+  "keywords": [
+   "PROPICONAZOLE 25%EC 1LT",
+   "Pop25"
+  ],
+  "variants": [
+   {
+    "sku": "FUN-PROP-POP-1LT",
+    "size": "1 L",
+    "price": 1000,
+    "spray": [
+     1.0,
+     2.0,
+     "ml"
+    ],
+    "soil": null,
+    "image": "assets/img/p/FUN-PROP-POP-1LT.webp"
+   }
+  ],
+  "hidden": false
+ },
+ {
+  "id": "parasmoti",
+  "name": "Parasmoti",
+  "brand": "Parasmoti",
+  "formula": "Sulphur 40% SC",
+  "category": "fungicides",
+  "about": "Contact sulphur used against powdery mildew. It also helps against mites and supplies sulphur.",
+  "helps": [
+   "powdery",
+   "mites"
+  ],
+  "keywords": [
+   "SULPHUR 40% SC 1LT",
+   "Paras Moti",
+   "sulfur",
+   "గంధకం",
+   "సల్ఫర్"
+  ],
+  "variants": [
+   {
+    "sku": "FUN-SULP-PAR-1LT",
+    "size": "1 L",
+    "price": 200,
+    "spray": [
+     1.0,
+     2.5,
+     "ml"
+    ],
+    "soil": null,
+    "image": "assets/img/p/FUN-SULP-PAR-1LT.webp"
+   }
+  ],
+  "hidden": false
+ },
+ {
+  "id": "sulfer-g",
+  "name": "Sulfer-G",
+  "brand": "Sulfer-G",
+  "formula": "Sulphur 80% WG",
+  "category": "fungicides",
+  "about": "Contact sulphur used against powdery mildew. It also helps against mites and supplies sulphur.",
+  "helps": [
+   "powdery",
+   "mites"
+  ],
+  "keywords": [
+   "SULPHUR 80% WG 1KG",
+   "SulferG",
+   "sulfur",
+   "గంధకం",
+   "సల్ఫర్"
+  ],
+  "variants": [
+   {
+    "sku": "FUN-SULP-SUL-1KG",
+    "size": "1 kg",
+    "price": 120,
+    "spray": [
+     2.0,
+     3.0,
+     "g"
+    ],
+    "soil": null,
+    "image": "assets/img/p/FUN-SULP-SUL-1KG.webp"
+   }
+  ],
+  "hidden": false
+ },
+ {
+  "id": "extra-cover",
+  "name": "Extra Cover",
+  "brand": "Extra Cover",
+  "formula": "Tebuconazole 50% + Trifloxystrobin 25% WG",
+  "category": "fungicides",
+  "about": "Systemic fungicide combination used against blast, sheath blight, mildew and leaf spots.",
+  "helps": [
+   "blast",
+   "powdery",
+   "leafspot"
+  ],
+  "keywords": [
+   "Extra Cover",
+   "TEBUCONAZOLE 50% + TRIFLOXYSTROBIN 25% WG 1KG",
+   "ExtraCover"
+  ],
+  "variants": [
+   {
+    "sku": "FUN-TEB-TRI-1KG",
+    "size": "1 kg",
+    "price": 3400,
+    "spray": [
+     0.5,
+     0.5,
+     "g"
+    ],
+    "soil": null,
+    "image": "assets/img/p/FUN-TEB-TRI-1KG.webp"
+   }
+  ],
+  "hidden": false
+ },
+ {
+  "id": "greenza",
+  "name": "Greenza",
+  "brand": "Greenza",
+  "formula": "Thifluzamide 24% SC",
+  "category": "fungicides",
+  "about": "Systemic fungicide used mainly against sheath blight in paddy.",
+  "helps": [
+   "blast"
+  ],
+  "keywords": [
+   "Greenza",
+   "THIFLUZAMIDE 24% SC 1LT"
+  ],
+  "variants": [
+   {
+    "sku": "FUN-THIF-GRE-1LT",
+    "size": "1 L",
+    "price": 2200,
+    "spray": null,
+    "soil": null,
+    "image": "assets/img/p/FUN-THIF-GRE-1LT.webp"
+   }
+  ],
+  "hidden": false
+ },
+ {
+  "id": "thoko",
+  "name": "Thoko",
+  "brand": "Thoko",
+  "formula": "Thiophanate Methyl 70% WP",
+  "category": "fungicides",
+  "about": "Systemic fungicide for leaf spots, powdery mildew and wilt.",
+  "helps": [
+   "leafspot",
+   "powdery",
+   "rootrot"
+  ],
+  "keywords": [
+   "Hoko",
+   "THIOPHANATE METHY 70% WP 1KG",
+   "hoko"
+  ],
+  "variants": [
+   {
+    "sku": "FUN-THIO-THO-1KG",
+    "size": "1 kg",
+    "price": 700,
+    "spray": [
+     1.0,
+     2.5,
+     "g"
+    ],
+    "soil": null,
+    "image": "assets/img/p/FUN-THIO-THO-1KG.webp"
+   }
+  ],
+  "hidden": false
+ },
+ {
+  "id": "emergency-75",
+  "name": "Emergency 75",
+  "brand": "Emergency 75",
+  "formula": "Tricyclazole 70% WG",
+  "category": "fungicides",
+  "about": "Systemic fungicide used specifically against blast in paddy.",
+  "helps": [
+   "blast"
+  ],
+  "keywords": [
+   "TRICYCLAZOLE 70%WG 120GM",
+   "Emergency 75"
+  ],
+  "variants": [
+   {
+    "sku": "FUN-TRIC-EME-120GM",
+    "size": "120 g",
+    "price": 200,
+    "spray": [
+     1.0,
+     2.5,
+     "g"
+    ],
+    "soil": null,
+    "image": "assets/img/p/FUN-TRIC-EME-120GM.webp",
+    "drawn": true
+   }
+  ],
+  "hidden": false
+ },
+ {
+  "id": "validation",
+  "name": "Validation",
+  "brand": "Validation",
+  "formula": "Validamycin 3% L",
+  "category": "fungicides",
+  "about": "Antibiotic fungicide used mainly against sheath blight in paddy.",
+  "helps": [
+   "blast"
+  ],
+  "keywords": [
+   "Validation",
+   "VALIDAMYCIN 3% L 1LT"
+  ],
+  "variants": [
+   {
+    "sku": "GEN-VALI-VAL-1LT",
+    "size": "1 L",
+    "price": 400,
+    "spray": null,
+    "soil": null,
+    "image": "assets/img/p/GEN-VALI-VAL-1LT.webp"
+   }
+  ],
+  "hidden": false
+ },
+ {
+  "id": "green-pyra",
+  "name": "Green Pyra",
+  "brand": "",
+  "formula": "",
+  "category": "fungicides",
+  "about": "",
+  "helps": [],
+  "keywords": [
+   "Green Pyra",
+   "Green Pyra 1KG"
+  ],
+  "variants": [
+   {
+    "sku": "GEN-GREE-GRE-1KG",
+    "size": "1 kg",
+    "price": 1500,
+    "spray": null,
+    "soil": null,
+    "image": "assets/img/p/GEN-GREE-GRE-1KG.webp",
+    "drawn": true
+   }
+  ],
+  "hidden": false
+ },
+ {
+  "id": "green-pendi",
+  "name": "Green Pendi",
+  "brand": "Green Pendi",
+  "formula": "Pendimethalin 30% EC",
+  "category": "herbicides",
+  "about": "Pre-emergence herbicide. It is applied before weeds sprout, on moist soil.",
+  "helps": [
+   "weeds"
+  ],
+  "keywords": [
+   "PENDIMETHALIN 30% EC 1LT",
+   "GreenPendi"
+  ],
+  "variants": [
+   {
+    "sku": "HER-PEND-GRE-1LT",
+    "size": "1 L",
+    "price": 400,
+    "spray": null,
+    "soil": null,
+    "image": "assets/img/p/HER-PEND-GRE-1LT.webp"
+   }
+  ],
+  "hidden": false
+ },
+ {
+  "id": "pretiwell",
+  "name": "Pretiwell",
+  "brand": "Pretiwell",
+  "formula": "Pretilachlor 50% EC",
+  "category": "herbicides",
+  "about": "Pre-emergence herbicide used in transplanted paddy.",
+  "helps": [
+   "weeds"
+  ],
+  "keywords": [
+   "PRETILACHLOR 50% EC 1LT",
+   "PretiWell"
+  ],
+  "variants": [
+   {
+    "sku": "HER-PRET-PRE-1LT",
+    "size": "1 L",
+    "price": 500,
+    "spray": null,
+    "soil": null,
+    "image": "assets/img/p/HER-PRET-PRE-1LT.webp"
+   }
+  ],
+  "hidden": false
+ },
+ {
+  "id": "terminator",
+  "name": "Terminator",
+  "brand": "Terminator",
+  "formula": "Glufosinate Ammonium 30.5% SL",
+  "category": "herbicides",
+  "about": "Non-selective contact herbicide for weeds between rows. Keep the spray off the crop.",
+  "helps": [
+   "weeds"
+  ],
+  "keywords": [
+   "GLUFOSINATE AMMONIUM 30.5% SL 1LT",
+   "Terminator"
+  ],
+  "variants": [
+   {
+    "sku": "HER-GLUF-TER-1LT",
+    "size": "1 L",
+    "price": 500,
+    "spray": null,
+    "soil": null,
+    "image": "assets/img/p/HER-GLUF-TER-1LT.webp",
+    "drawn": true
+   }
+  ],
+  "hidden": false
+ },
+ {
+  "id": "green-d",
+  "name": "Green D",
+  "brand": "Green D",
+  "formula": "2,4-D Amine Salt 58% SL",
+  "category": "herbicides",
+  "about": "Selective herbicide used against broad-leaf weeds.",
+  "helps": [
+   "weeds"
+  ],
+  "keywords": [
+   "GreenD",
+   "2.4-D AMINE SALT 58% SL 1LT"
+  ],
+  "variants": [
+   {
+    "sku": "HER-DAMI-GRE-1LT",
+    "size": "1 L",
+    "price": 350,
+    "spray": null,
+    "soil": null,
+    "image": "assets/img/p/HER-DAMI-GRE-1LT.webp"
+   }
+  ],
+  "hidden": false
+ },
+ {
+  "id": "boron-20",
+  "name": "Boron 20%",
+  "brand": "",
+  "formula": "",
+  "category": "micro",
+  "about": "Water-soluble boron. Boron supports flowering, pollination and fruit set.",
+  "helps": [
+   "flowerdrop",
+   "deficiency"
+  ],
+  "keywords": [
+   "BORON20",
+   "BORON 20% 1KG",
+   "Boron",
+   "Boron Bag",
+   "Boron 25kg",
+   "BORON 20% 25KG",
+   "బోరాన్"
+  ],
+  "variants": [
+   {
+    "sku": "MIC-CHEL-EDT-1KG",
+    "size": "1 kg",
+    "price": 300,
+    "spray": [
+     1.0,
+     2.0,
+     "g"
+    ],
+    "soil": [
+     1.0,
+     2.0,
+     "kg"
+    ],
+    "image": "assets/img/p/MIC-CHEL-EDT-1KG.webp"
+   },
+   {
+    "sku": "MIC-BORO-25KG",
+    "size": "25 kg",
+    "price": 7000,
+    "spray": [
+     1.0,
+     2.0,
+     "g"
+    ],
+    "soil": [
+     1.0,
+     2.0,
+     "kg"
+    ],
+    "image": "assets/img/p/MIC-BORO-25KG.webp",
+    "drawn": true
+   }
+  ],
+  "hidden": false,
+  "youtube": [
+   "M8YDgTG4kkQ"
+  ]
+ },
+ {
+  "id": "chelated-boron-12",
+  "name": "Chelated Boron 12%",
+  "brand": "",
+  "formula": "",
+  "category": "micro",
+  "about": "Boron in an easy-to-absorb form. Boron supports flowering, pollination and fruit set.",
+  "helps": [
+   "flowerdrop",
+   "deficiency"
+  ],
+  "keywords": [
+   "BORON12",
+   "CHELATED BORON 12% 1KG",
+   "EDTA Boron",
+   "Boron Ch Bag",
+   "Boron Ch 25kg",
+   "CHELATED BORON 12% 25KG",
+   "బోరాన్"
+  ],
+  "variants": [
+   {
+    "sku": "MIC-CHEL-BOR-1KG",
+    "size": "1 kg",
+    "price": 350,
+    "spray": [
+     1.0,
+     2.0,
+     "g"
+    ],
+    "soil": [
+     1.0,
+     2.0,
+     "kg"
+    ],
+    "image": "assets/img/p/MIC-CHEL-BOR-1KG.webp"
+   },
+   {
+    "sku": "MIC-BORO-EDTA-25KG",
+    "size": "25 kg",
+    "price": 7000,
+    "spray": [
+     1.0,
+     2.0,
+     "g"
+    ],
+    "soil": [
+     1.0,
+     2.0,
+     "kg"
+    ],
+    "image": "assets/img/p/MIC-BORO-EDTA-25KG.webp",
+    "drawn": true
+   }
+  ],
+  "hidden": false,
+  "youtube": [
+   "M8YDgTG4kkQ"
+  ]
+ },
+ {
+  "id": "cal-plus",
+  "name": "Cal Plus",
+  "brand": "Cal Plus",
+  "formula": "Chelated Calcium 12%",
+  "category": "micro",
+  "about": "Chelated calcium for firm fruit and strong cell walls. Used where fruit tips rot or fruit cracks.",
+  "helps": [
+   "fruitsize",
+   "deficiency"
+  ],
+  "keywords": [
+   "EDTA CALCIUM",
+   "calcium ch",
+   "ca",
+   "CHELATED CALCIUM 12% 1KG",
+   "Cal Plus",
+   "కాల్షియం"
+  ],
+  "variants": [
+   {
+    "sku": "MIC-CHEL-CAL-1KG",
+    "size": "1 kg",
+    "price": 500,
+    "spray": [
+     1.0,
+     2.0,
+     "g"
+    ],
+    "soil": [
+     1.0,
+     2.0,
+     "kg"
+    ],
+    "image": "assets/img/p/MIC-CHEL-CAL-1KG.webp"
+   }
+  ],
+  "badge": "best",
+  "hidden": false
+ },
+ {
+  "id": "chelated-calcium-10",
+  "name": "Chelated Calcium 10%",
+  "brand": "",
+  "formula": "",
+  "category": "micro",
+  "about": "Chelated calcium for firm fruit and strong cell walls. Used where fruit tips rot or fruit cracks.",
+  "helps": [
+   "fruitsize",
+   "deficiency"
+  ],
+  "keywords": [
+   "Calcium bag",
+   "Calcium Ch 25kg",
+   "CHELATED CALCIUM 10% 25KG",
+   "కాల్షియం"
+  ],
+  "variants": [
+   {
+    "sku": "MIC-CHEL-1KG",
+    "size": "25 kg",
+    "price": 9500,
+    "spray": [
+     1.0,
+     2.0,
+     "g"
+    ],
+    "soil": [
+     1.0,
+     2.0,
+     "kg"
+    ],
+    "image": "assets/img/p/MIC-CHEL-1KG.webp",
+    "drawn": true
+   }
+  ],
+  "hidden": false
+ },
+ {
+  "id": "chelated-copper-12",
+  "name": "Chelated Copper 12%",
+  "brand": "",
+  "formula": "",
+  "category": "micro",
+  "about": "Chelated copper to correct copper deficiency.",
+  "helps": [
+   "deficiency"
+  ],
+  "keywords": [
+   "EDTA COPPER",
+   "Cu",
+   "CHELATED COPPER 12% 1KG",
+   "EDTA Cu",
+   "కాపర్",
+   "రాగి"
+  ],
+  "variants": [
+   {
+    "sku": "MIC-CHEL-CU-1KG",
+    "size": "1 kg",
+    "price": 750,
+    "spray": [
+     1.0,
+     2.0,
+     "g"
+    ],
+    "soil": [
+     1.0,
+     2.0,
+     "kg"
+    ],
+    "image": "assets/img/p/MIC-CHEL-CU-1KG.webp"
+   }
+  ],
+  "hidden": false
+ },
+ {
+  "id": "chelated-ferrous-12",
+  "name": "Chelated Ferrous 12%",
+  "brand": "",
+  "formula": "",
+  "category": "micro",
+  "about": "Chelated iron to correct yellowing of young leaves.",
+  "helps": [
+   "yellow",
+   "deficiency"
+  ],
+  "keywords": [
+   "EDTA FERROUS",
+   "Fe",
+   "Iron",
+   "CHELATED FERROUS 12% 1KG",
+   "EDTA Fe",
+   "IRON BAG",
+   "FE BAG",
+   "FE 25",
+   "CHELATED FERROUS 12% 25KG",
+   "iron",
+   "ఐరన్",
+   "ఇనుము"
+  ],
+  "variants": [
+   {
+    "sku": "MIC-CHEL-FE-1KG",
+    "size": "1 kg",
+    "price": 400,
+    "spray": [
+     1.0,
+     2.0,
+     "g"
+    ],
+    "soil": [
+     1.0,
+     2.0,
+     "kg"
+    ],
+    "image": "assets/img/p/MIC-CHEL-FE-1KG.webp"
+   },
+   {
+    "sku": "MIC-CHEL-FE-25KG",
+    "size": "25 kg",
+    "price": 7500,
+    "spray": [
+     1.0,
+     2.0,
+     "g"
+    ],
+    "soil": [
+     1.0,
+     2.0,
+     "kg"
+    ],
+    "image": "assets/img/p/MIC-CHEL-FE-25KG.webp",
+    "drawn": true
+   }
+  ],
+  "badge": "best",
+  "hidden": false
+ },
+ {
+  "id": "chelated-ferrous-eddha-ortho-6",
+  "name": "Chelated Ferrous EDDHA (Ortho) 6%",
+  "brand": "",
+  "formula": "",
+  "category": "micro",
+  "about": "Iron in the EDDHA form, which stays available even in alkaline soils.",
+  "helps": [
+   "yellow",
+   "deficiency"
+  ],
+  "keywords": [
+   "EDTA FERROUS ORTHO EDDHA",
+   "CHELATED FERROUS ORTHO EDDHA 6% 1KG",
+   "EDTA Fe Ortho",
+   "iron",
+   "ఐరన్",
+   "ఇనుము"
+  ],
+  "variants": [
+   {
+    "sku": "MIC-CHEL-FEOR-1KG",
+    "size": "1 kg",
+    "price": 650,
+    "spray": [
+     1.0,
+     2.0,
+     "g"
+    ],
+    "soil": [
+     1.0,
+     2.0,
+     "kg"
+    ],
+    "image": "assets/img/p/MIC-CHEL-FEOR-1KG.webp"
+   }
+  ],
+  "hidden": false
+ },
+ {
+  "id": "chelated-magnesium-6",
+  "name": "Chelated Magnesium 6%",
+  "brand": "",
+  "formula": "",
+  "category": "micro",
+  "about": "Chelated magnesium. Magnesium is at the centre of chlorophyll and keeps leaves green.",
+  "helps": [
+   "yellow",
+   "deficiency"
+  ],
+  "keywords": [
+   "EDTA MAGNESIUM",
+   "Mg",
+   "CHELATED MAGNESIUM 6% 1KG",
+   "EDTA Mg",
+   "MG BAG",
+   "MG 25",
+   "CHELATED MAGNESIUM 6% 25KG",
+   "మెగ్నీషియం"
+  ],
+  "variants": [
+   {
+    "sku": "MIC-CHEL-MG-1KG",
+    "size": "1 kg",
+    "price": 400,
+    "spray": [
+     1.0,
+     2.0,
+     "g"
+    ],
+    "soil": [
+     1.0,
+     2.0,
+     "kg"
+    ],
+    "image": "assets/img/p/MIC-CHEL-MG-1KG.webp"
+   },
+   {
+    "sku": "MIC-CHEL-MG-25KG",
+    "size": "25 kg",
+    "price": 7500,
+    "spray": [
+     1.0,
+     2.0,
+     "g"
+    ],
+    "soil": [
+     1.0,
+     2.0,
+     "kg"
+    ],
+    "image": "assets/img/p/MIC-CHEL-MG-25KG.webp",
+    "drawn": true
+   }
+  ],
+  "badge": "best",
+  "hidden": false
+ },
+ {
+  "id": "chelated-manganese-12",
+  "name": "Chelated Manganese 12%",
+  "brand": "",
+  "formula": "",
+  "category": "micro",
+  "about": "Chelated manganese to correct manganese deficiency.",
+  "helps": [
+   "yellow",
+   "deficiency"
+  ],
+  "keywords": [
+   "EDTA MANGANESE",
+   "Mn",
+   "CHELATED MANGANESE 12% 1KG",
+   "EDTA Mn",
+   "MN BAG",
+   "MN 25",
+   "CHELATED MANGANESE 12% 25KG",
+   "మాంగనీస్"
+  ],
+  "variants": [
+   {
+    "sku": "MIC-CHEL-MN-1KG",
+    "size": "1 kg",
+    "price": 400,
+    "spray": [
+     1.0,
+     2.0,
+     "g"
+    ],
+    "soil": [
+     1.0,
+     2.0,
+     "kg"
+    ],
+    "image": "assets/img/p/MIC-CHEL-MN-1KG.webp"
+   },
+   {
+    "sku": "MIC-CHEL-MN-25KG",
+    "size": "25 kg",
+    "price": 7500,
+    "spray": [
+     1.0,
+     2.0,
+     "g"
+    ],
+    "soil": [
+     1.0,
+     2.0,
+     "kg"
+    ],
+    "image": "assets/img/p/MIC-CHEL-MN-25KG.webp",
+    "drawn": true
+   }
+  ],
+  "badge": "best",
+  "hidden": false
+ },
+ {
+  "id": "super-6",
+  "name": "Super 6",
+  "brand": "Super 6",
+  "formula": "Chelated Micro Nutrients",
+  "category": "micro",
+  "about": "A mix of essential micronutrients for crops showing more than one deficiency.",
+  "helps": [
+   "deficiency",
+   "yellow"
+  ],
+  "keywords": [
+   "EDTA Micro",
+   "Super6",
+   "CHELATED MICRO NUTRIENTS 1KG",
+   "SUPER6",
+   "MICRO 25",
+   "SUPER6 25",
+   "MICRO BAG",
+   "SUPER6 BAG",
+   "CHELATED MICRO NUTRIENTS 25KG"
+  ],
+  "variants": [
+   {
+    "sku": "MIC-CHEL-SUP-1KG",
+    "size": "1 kg",
+    "price": 500,
+    "spray": [
+     1.0,
+     2.0,
+     "g"
+    ],
+    "soil": [
+     1.0,
+     2.0,
+     "kg"
+    ],
+    "image": "assets/img/p/MIC-CHEL-SUP-1KG.webp"
+   },
+   {
+    "sku": "MIC-CHEL-SUP-25KG",
+    "size": "25 kg",
+    "price": 7750,
+    "spray": [
+     1.0,
+     2.0,
+     "g"
+    ],
+    "soil": [
+     1.0,
+     2.0,
+     "kg"
+    ],
+    "image": "assets/img/p/MIC-CHEL-SUP-25KG.webp",
+    "drawn": true
+   }
+  ],
+  "hidden": false
+ },
+ {
+  "id": "nutri-6",
+  "name": "Nutri 6",
+  "brand": "Nutri 6",
+  "formula": "Chelated Micro Nutrients",
+  "category": "micro",
+  "about": "A mix of essential micronutrients for crops showing more than one deficiency.",
+  "helps": [
+   "deficiency",
+   "yellow"
+  ],
+  "keywords": [
+   "EDTA Micro",
+   "NUTRI 7",
+   "CHELATED MICRO NUTRIENTS 1KG",
+   "NUTRI7"
+  ],
+  "variants": [
+   {
+    "sku": "MIC-CHEL-NUT-1KG",
+    "size": "1 kg",
+    "price": 380,
+    "spray": [
+     1.0,
+     2.0,
+     "g"
+    ],
+    "soil": [
+     1.0,
+     2.0,
+     "kg"
+    ],
+    "image": "assets/img/p/MIC-CHEL-NUT-1KG.webp"
+   }
+  ],
+  "hidden": false
+ },
+ {
+  "id": "zinc-pro",
+  "name": "Zinc Pro",
+  "brand": "Zinc Pro",
+  "formula": "Chelated Zinc 12%",
+  "category": "micro",
+  "about": "Chelated zinc for even growth and new leaves. Used where paddy and maize stay stunted or bronzed.",
+  "helps": [
+   "deficiency",
+   "yellow"
+  ],
+  "keywords": [
+   "EDTA ZINC",
+   "zn",
+   "CHELATED ZINC 12% 1KG",
+   "Zinc Pro",
+   "ZN BAG",
+   "ZN 25",
+   "CHELATED ZINC 12% 25KG",
+   "jinc",
+   "జింక్"
+  ],
+  "variants": [
+   {
+    "sku": "MIC-CHEL-ZIN-1KG",
+    "size": "1 kg",
+    "price": 400,
+    "spray": [
+     1.0,
+     2.0,
+     "g"
+    ],
+    "soil": [
+     1.0,
+     2.0,
+     "kg"
+    ],
+    "image": "assets/img/p/MIC-CHEL-ZIN-1KG.webp"
+   },
+   {
+    "sku": "MIC-CHEL-ZIN-25KG",
+    "size": "25 kg",
+    "price": 7500,
+    "spray": [
+     1.0,
+     2.0,
+     "g"
+    ],
+    "soil": [
+     1.0,
+     2.0,
+     "kg"
+    ],
+    "image": "assets/img/p/MIC-CHEL-ZIN-25KG.webp",
+    "drawn": true
+   }
+  ],
+  "badge": "best",
+  "hidden": false
+ },
+ {
+  "id": "magnesium-sulphate",
+  "name": "Magnesium Sulphate",
+  "brand": "",
+  "formula": "",
+  "category": "micro",
+  "about": "Water-soluble magnesium and sulphur for greener leaves.",
+  "helps": [
+   "yellow",
+   "deficiency"
+  ],
+  "keywords": [
+   "Mg Sulphate",
+   "MAGNESIUM SULPHATE 1KG",
+   "మెగ్నీషియం"
+  ],
+  "variants": [
+   {
+    "sku": "MIC-MAGN-2KG",
+    "size": "1 kg",
+    "price": 60,
+    "spray": null,
+    "soil": null,
+    "image": "assets/img/p/MIC-MAGN-2KG.webp"
+   }
+  ],
+  "hidden": false
+ },
+ {
+  "id": "micro-nutrients",
+  "name": "Micro Nutrients",
+  "brand": "",
+  "formula": "",
+  "category": "micro",
+  "about": "A mix of essential micronutrients for crops showing more than one deficiency.",
+  "helps": [
+   "deficiency",
+   "yellow"
+  ],
+  "keywords": [
+   "micro",
+   "MICRO NUTRIENTS 1LT"
+  ],
+  "variants": [
+   {
+    "sku": "MIC-MICR-1LT",
+    "size": "1 L",
+    "price": 300,
+    "spray": [
+     2.0,
+     3.0,
+     "ml"
+    ],
+    "soil": null,
+    "image": "assets/img/p/MIC-MICR-1LT.webp"
+   }
+  ],
+  "hidden": false
+ },
+ {
+  "id": "molybdenum",
+  "name": "Molybdenum",
+  "brand": "",
+  "formula": "",
+  "category": "micro",
+  "about": "A trace nutrient that helps plants use nitrogen. Needed in very small amounts.",
+  "helps": [
+   "deficiency"
+  ],
+  "keywords": [
+   "Molyb",
+   "MOLYBDENUM 1KG"
+  ],
+  "variants": [
+   {
+    "sku": "MIC-MOLY-1KG",
+    "size": "1 kg",
+    "price": 4000,
+    "spray": null,
+    "soil": null,
+    "image": "assets/img/p/MIC-MOLY-1KG.webp"
+   }
+  ],
+  "hidden": false
+ },
+ {
+  "id": "micro6",
+  "name": "Micro6",
+  "brand": "",
+  "formula": "",
+  "category": "micro",
+  "about": "A liquid mix of micronutrients.",
+  "helps": [
+   "deficiency"
+  ],
+  "keywords": [
+   "Micro6 1LT",
+   "Micro6"
+  ],
+  "variants": [
+   {
+    "sku": "MIC-MICR-SIX-1LT",
+    "size": "1 L",
+    "price": null,
+    "spray": null,
+    "soil": null,
+    "image": "assets/img/p/MIC-MICR-SIX-1LT.webp",
+    "drawn": true
+   }
+  ],
+  "hidden": false
+ },
+ {
+  "id": "microplus",
+  "name": "MicroPlus",
+  "brand": "",
+  "formula": "",
+  "category": "micro",
+  "about": "A liquid mix of micronutrients.",
+  "helps": [
+   "deficiency"
+  ],
+  "keywords": [
+   "MicroPlus 1LT",
+   "MicroPlus"
+  ],
+  "variants": [
+   {
+    "sku": "MIC-MICR-PLUS-1LT",
+    "size": "1 L",
+    "price": null,
+    "spray": null,
+    "soil": null,
+    "image": "assets/img/p/MIC-MICR-PLUS-1LT.webp",
+    "drawn": true
+   }
+  ],
+  "hidden": false
+ },
+ {
+  "id": "ortho-phosphoric-acid-taiwan-85",
+  "name": "Ortho Phosphoric Acid (Taiwan) 85%",
+  "brand": "",
+  "formula": "",
+  "category": "npk",
+  "about": "Phosphoric acid for fertigation. Supplies phosphorus and helps keep drip lines clear. Strong acid: wear gloves and goggles.",
+  "helps": [
+   "roots",
+   "drip"
+  ],
+  "keywords": [
+   "Ortho Phosphoric",
+   "Phosparic Ortho",
+   "ORTHO PHOSPHORIC ACID(Taiwan) 85% 20LT 35KG",
+   "fosfo",
+   "భాస్వరం",
+   "ఫాస్ఫరస్"
+  ],
+  "variants": [
+   {
+    "sku": "NPK-ORTH-20LT",
+    "size": "20 L (35 kg)",
+    "price": 3000,
+    "spray": [
+     1.0,
+     1.0,
+     "ml"
+    ],
+    "soil": [
+     1.0,
+     2.0,
+     "L"
+    ],
+    "image": "assets/img/p/NPK-ORTH-20LT.webp"
+   }
+  ],
+  "hidden": false,
+  "youtube": [
+   "60ftGSd_KpA"
+  ]
+ },
+ {
+  "id": "phosphoric-acid-taiwan-85",
+  "name": "Phosphoric Acid (Taiwan) 85%",
+  "brand": "",
+  "formula": "",
+  "category": "npk",
+  "about": "Phosphoric acid for fertigation. Supplies phosphorus and helps keep drip lines clear. Strong acid: wear gloves and goggles.",
+  "helps": [
+   "roots",
+   "drip"
+  ],
+  "keywords": [
+   "Phosphoric Blue 5L",
+   "PHOSPHORIC ACID(Taiwan) 85% 5LT 8KG",
+   "fosfo",
+   "భాస్వరం",
+   "ఫాస్ఫరస్"
+  ],
+  "variants": [
+   {
+    "sku": "NPK-PHOS-5LT",
+    "size": "5 L (8 kg)",
+    "price": 800,
+    "spray": [
+     1.0,
+     1.0,
+     "ml"
+    ],
+    "soil": [
+     1.0,
+     2.0,
+     "L"
+    ],
+    "image": "assets/img/p/NPK-PHOS-5LT.webp",
+    "drawn": true
+   }
+  ],
+  "hidden": false,
+  "youtube": [
+   "GnNYVlCZO10"
+  ]
+ },
+ {
+  "id": "k-more",
+  "name": "K-More",
+  "brand": "K-More",
+  "formula": "Potash Nano Powder",
+  "category": "npk",
+  "about": "Potash for fruit filling, size and shine.",
+  "helps": [
+   "fruitsize",
+   "fruitcolour"
+  ],
+  "keywords": [
+   "K-more",
+   "POTASH NANO POWDER 1KG",
+   "K-More",
+   "పొటాష్"
+  ],
+  "variants": [
+   {
+    "sku": "NPK-POTA-KMO-1KG",
+    "size": "1 kg",
+    "price": 400,
+    "spray": [
+     2.0,
+     3.0,
+     "g"
+    ],
+    "soil": [
+     1.0,
+     1.0,
+     "kg"
+    ],
+    "image": "assets/img/p/NPK-POTA-KMO-1KG.webp"
+   }
+  ],
+  "hidden": false
+ },
+ {
+  "id": "potassium-hydroxide",
+  "name": "Potassium Hydroxide",
+  "brand": "",
+  "formula": "",
+  "category": "npk",
+  "about": "Strong alkali. Corrosive: wear gloves and goggles.",
+  "helps": [],
+  "keywords": [
+   "Caustic Soda",
+   "Castic soda",
+   "POTTASIUM HYDROXIDE 1KG"
+  ],
+  "variants": [
+   {
+    "sku": "NPK-POTT-1KG",
+    "size": "1 kg",
+    "price": 250,
+    "spray": null,
+    "soil": null,
+    "image": "assets/img/p/NPK-POTT-1KG.webp",
+    "drawn": true
+   }
+  ],
+  "hidden": false
+ },
+ {
+  "id": "phospho-plus",
+  "name": "Phospho Plus",
+  "brand": "Phospho Plus",
+  "formula": "Phosphorus Nano 25%",
+  "category": "npk",
+  "about": "Liquid phosphorus for rooting, tillering and flowering.",
+  "helps": [
+   "roots",
+   "flowerdrop"
+  ],
+  "keywords": [
+   "PhosphoRich",
+   "PHOSPHORUS NANO 25% 20LT",
+   "fosfo",
+   "భాస్వరం",
+   "ఫాస్ఫరస్"
+  ],
+  "variants": [
+   {
+    "sku": "NPK-PHOS-PHO-20LT",
+    "size": "20 L",
+    "price": 3300,
+    "spray": [
+     2.0,
+     4.0,
+     "ml"
+    ],
+    "soil": [
+     2.0,
+     2.0,
+     "L"
+    ],
+    "image": "assets/img/p/NPK-PHOS-PHO-20LT.webp"
+   }
+  ],
+  "badge": "best",
+  "hidden": false
+ },
+ {
+  "id": "redox-k",
+  "name": "Redox-K",
+  "brand": "Redox-K",
+  "formula": "Organic Potash",
+  "category": "npk",
+  "about": "Potash for fruit filling, size and shine.",
+  "helps": [
+   "fruitsize",
+   "fruitcolour"
+  ],
+  "keywords": [
+   "redox-k",
+   "ORGANIC POTASH 20LT",
+   "Redox - K",
+   "పొటాష్"
+  ],
+  "variants": [
+   {
+    "sku": "NPK-ORGA-RED-20LT",
+    "size": "20 L",
+    "price": 2300,
+    "spray": null,
+    "soil": null,
+    "image": "assets/img/p/NPK-ORGA-RED-20LT.webp",
+    "drawn": true
+   }
+  ],
+  "hidden": false
+ },
+ {
+  "id": "green-missile",
+  "name": "Green Missile",
+  "brand": "",
+  "formula": "",
+  "category": "organic",
+  "about": "",
+  "helps": [],
+  "keywords": [
+   "GREEN MISSILE",
+   "Green Missile"
+  ],
+  "variants": [
+   {
+    "sku": "GEN-GREE-GRE-NA",
+    "size": "1 L",
+    "price": 500,
+    "spray": null,
+    "soil": null,
+    "image": "assets/img/p/GEN-GREE-GRE-NA.webp",
+    "drawn": true
+   }
+  ],
+  "hidden": false
+ },
+ {
+  "id": "astra",
+  "name": "Astra",
+  "brand": "Astra",
+  "formula": "Amino + Fulvic + Humic Mix",
+  "category": "organic",
+  "about": "Amino, fulvic and humic acids in one liquid, for growth and nutrient uptake.",
+  "helps": [
+   "growth",
+   "roots"
+  ],
+  "keywords": [
+   "Astra",
+   "AMINO + FULVIC + HUMIC combine mix 1LT",
+   "humik",
+   "హ్యూమిక్",
+   "అమైనో",
+   "ఫుల్విక్"
+  ],
+  "variants": [
+   {
+    "sku": "ORG-AMFU-1LT",
+    "size": "1 L",
+    "price": 300,
+    "spray": [
+     2.0,
+     2.0,
+     "ml"
+    ],
+    "soil": null,
+    "image": "assets/img/p/ORG-AMFU-1LT.webp"
+   }
+  ],
+  "hidden": false
+ },
+ {
+  "id": "amino-acid",
+  "name": "Amino Acid",
+  "brand": "",
+  "formula": "",
+  "category": "organic",
+  "about": "Amino acids for quick recovery and steady growth.",
+  "helps": [
+   "growth",
+   "stress"
+  ],
+  "keywords": [
+   "Amino25",
+   "AMINO ACID 25KG",
+   "అమైనో"
+  ],
+  "variants": [
+   {
+    "sku": "ORG-AMIN-25KG",
+    "size": "25 kg",
+    "price": 6500,
+    "spray": [
+     2.0,
+     2.0,
+     "g"
+    ],
+    "soil": [
+     1.0,
+     1.0,
+     "kg"
+    ],
+    "image": "assets/img/p/ORG-AMIN-25KG.webp",
+    "drawn": true
+   }
+  ],
+  "hidden": false
+ },
+ {
+  "id": "amino-acid-80-pure-hydro-proteins-20",
+  "name": "Amino Acid 80% (Pure) + Hydro Proteins 20%",
+  "brand": "",
+  "formula": "",
+  "category": "organic",
+  "about": "Amino acids for quick recovery and steady growth.",
+  "helps": [
+   "growth",
+   "stress"
+  ],
+  "keywords": [
+   "Amino",
+   "AMINO ACID 80% (Pure) + HYDRO PROTEINS 20% 1KG",
+   "అమైనో"
+  ],
+  "variants": [
+   {
+    "sku": "ORG-AMHY-1KG",
+    "size": "1 kg",
+    "price": 350,
+    "spray": [
+     2.0,
+     2.0,
+     "g"
+    ],
+    "soil": [
+     1.0,
+     1.0,
+     "kg"
+    ],
+    "image": "assets/img/p/ORG-AMHY-1KG.webp"
+   }
+  ],
+  "badge": "best",
+  "hidden": false
+ },
+ {
+  "id": "emulsifier",
+  "name": "Emulsifier",
+  "brand": "",
+  "formula": "",
+  "category": "organic",
+  "about": "Mixes oils such as neem oil evenly into spray water.",
+  "helps": [
+   "spray"
+  ],
+  "keywords": [
+   "emuls",
+   "EMULSIFIER"
+  ],
+  "variants": [
+   {
+    "sku": "ORG-EMUL-NA",
+    "size": "1 L",
+    "price": 400,
+    "spray": null,
+    "soil": null,
+    "image": "assets/img/p/ORG-EMUL-NA.webp"
+   }
+  ],
+  "hidden": false
+ },
+ {
+  "id": "fulvic-acid-potash-10",
+  "name": "Fulvic Acid + Potash 10%",
+  "brand": "",
+  "formula": "",
+  "category": "organic",
+  "about": "Fulvic acid with potash. Fulvic helps carry nutrients into the plant.",
+  "helps": [
+   "growth",
+   "fruitsize"
+  ],
+  "keywords": [
+   "Fulvic",
+   "FULVIC ACID + POTASH 10% 1KG",
+   "Fulvic25",
+   "FULVIC ACID + POTASH 10% 25KG",
+   "ఫుల్విక్",
+   "పొటాష్"
+  ],
+  "variants": [
+   {
+    "sku": "ORG-FUPO-1KG",
+    "size": "1 kg",
+    "price": 300,
+    "spray": [
+     2.0,
+     2.0,
+     "g"
+    ],
+    "soil": [
+     1.0,
+     1.0,
+     "kg"
+    ],
+    "image": "assets/img/p/ORG-FUPO-1KG.webp"
+   },
+   {
+    "sku": "ORG-FUPO-25KG",
+    "size": "25 kg",
+    "price": 5500,
+    "spray": [
+     2.0,
+     2.0,
+     "g"
+    ],
+    "soil": [
+     1.0,
+     1.0,
+     "kg"
+    ],
+    "image": "assets/img/p/ORG-FUPO-25KG.webp",
+    "drawn": true
+   }
+  ],
+  "badge": "best",
+  "hidden": false
+ },
+ {
+  "id": "green-seaweed-norway",
+  "name": "Green Seaweed (Norway)",
+  "brand": "",
+  "formula": "",
+  "category": "organic",
+  "about": "Seaweed extract, a natural growth stimulant that supports roots, flowering and recovery from stress.",
+  "helps": [
+   "growth",
+   "stress",
+   "flowerdrop"
+  ],
+  "keywords": [
+   "Green Seaweed",
+   "G.Sea",
+   "GREEN SEAWEED (Norway) 1KG",
+   "sea weed",
+   "సీవీడ్",
+   "నాచు"
+  ],
+  "variants": [
+   {
+    "sku": "ORG-GREE-1KG",
+    "size": "1 kg",
+    "price": 400,
+    "spray": [
+     2.0,
+     3.0,
+     "g"
+    ],
+    "soil": [
+     1.0,
+     1.0,
+     "kg"
+    ],
+    "image": "assets/img/p/ORG-GREE-1KG.webp"
+   }
+  ],
+  "hidden": false,
+  "youtube": [
+   "_MoqNX-0c0g"
+  ]
+ },
+ {
+  "id": "humic-acid-premium",
+  "name": "Humic Acid Premium",
+  "brand": "",
+  "formula": "",
+  "category": "organic",
+  "about": "Humic acid to improve soil structure, root growth and fertiliser use.",
+  "helps": [
+   "soil",
+   "roots"
+  ],
+  "keywords": [
+   "HumicPrem25",
+   "HUMIC ACID Premium 25KG",
+   "HumicPrem5",
+   "HUMIC ACID Premium 5KG",
+   "humik",
+   "హ్యూమిక్"
+  ],
+  "variants": [
+   {
+    "sku": "ORG-HUMI-PREM-5KG",
+    "size": "5 kg",
+    "price": 750,
+    "spray": [
+     1.0,
+     1.0,
+     "g"
+    ],
+    "soil": [
+     1.0,
+     1.0,
+     "kg"
+    ],
+    "image": "assets/img/p/ORG-HUMI-PREM-5KG.webp",
+    "drawn": true
+   },
+   {
+    "sku": "ORG-HUMI-PREM-25KG",
+    "size": "25 kg",
+    "price": 3100,
+    "spray": [
+     1.0,
+     1.0,
+     "g"
+    ],
+    "soil": [
+     1.0,
+     1.0,
+     "kg"
+    ],
+    "image": "assets/img/p/ORG-HUMI-PREM-25KG.webp",
+    "drawn": true
+   }
+  ],
+  "hidden": false
+ },
+ {
+  "id": "humic-acid-flakes",
+  "name": "Humic Acid Flakes",
+  "brand": "",
+  "formula": "",
+  "category": "organic",
+  "about": "Humic acid to improve soil structure, root growth and fertiliser use.",
+  "helps": [
+   "soil",
+   "roots"
+  ],
+  "keywords": [
+   "HumicFlake25",
+   "HUMIC ACID Flakes 25KG",
+   "HumicFlake1",
+   "HUMIC ACID Flakes 1KG",
+   "humik",
+   "హ్యూమిక్"
+  ],
+  "variants": [
+   {
+    "sku": "ORG-HUMI-FL-1KG",
+    "size": "1 kg",
+    "price": 200,
+    "spray": [
+     1.0,
+     1.0,
+     "g"
+    ],
+    "soil": [
+     1.0,
+     1.0,
+     "kg"
+    ],
+    "image": "assets/img/p/ORG-HUMI-FL-1KG.webp"
+   },
+   {
+    "sku": "ORG-HUMI-FL-25KG",
+    "size": "25 kg",
+    "price": 2900,
+    "spray": [
+     1.0,
+     1.0,
+     "g"
+    ],
+    "soil": [
+     1.0,
+     1.0,
+     "kg"
+    ],
+    "image": "assets/img/p/ORG-HUMI-FL-25KG.webp",
+    "drawn": true
+   }
+  ],
+  "badge": "best",
+  "hidden": false
+ },
+ {
+  "id": "humic-acid-powder",
+  "name": "Humic Acid Powder",
+  "brand": "",
+  "formula": "",
+  "category": "organic",
+  "about": "Humic acid to improve soil structure, root growth and fertiliser use.",
+  "helps": [
+   "soil",
+   "roots"
+  ],
+  "keywords": [
+   "Humic25",
+   "HumicPowd25",
+   "HUMIC ACID Powder 25KG",
+   "Humic5",
+   "HumicPowd5",
+   "HUMIC ACID Powder 5KG",
+   "Humic1K",
+   "Humic1",
+   "HumicPowd1",
+   "HUMIC ACID Powder 1KG",
+   "humik",
+   "హ్యూమిక్"
+  ],
+  "variants": [
+   {
+    "sku": "ORG-HUMI-1KG",
+    "size": "1 kg",
+    "price": 120,
+    "spray": [
+     1.0,
+     1.0,
+     "g"
+    ],
+    "soil": [
+     1.0,
+     1.0,
+     "kg"
+    ],
+    "image": "assets/img/p/ORG-HUMI-1KG.webp",
+    "drawn": true
+   },
+   {
+    "sku": "ORG-HUMI-5KG",
+    "size": "5 kg",
+    "price": 750,
+    "spray": [
+     1.0,
+     1.0,
+     "g"
+    ],
+    "soil": [
+     1.0,
+     1.0,
+     "kg"
+    ],
+    "image": "assets/img/p/ORG-HUMI-5KG.webp",
+    "drawn": true
+   },
+   {
+    "sku": "ORG-HUMI-25KG",
+    "size": "25 kg",
+    "price": 3000,
+    "spray": [
+     1.0,
+     1.0,
+     "g"
+    ],
+    "soil": [
+     1.0,
+     1.0,
+     "kg"
+    ],
+    "image": "assets/img/p/ORG-HUMI-25KG.webp",
+    "drawn": true
+   }
+  ],
+  "hidden": false
+ },
+ {
+  "id": "humic-acid",
+  "name": "Humic Acid",
+  "brand": "",
+  "formula": "",
+  "category": "organic",
+  "about": "Humic acid to improve soil structure, root growth and fertiliser use.",
+  "helps": [
+   "soil",
+   "roots"
+  ],
+  "keywords": [
+   "Humic1L",
+   "HUMIC ACID 1LT",
+   "Humic25L",
+   "HUMIC ACID 25LT",
+   "humik",
+   "హ్యూమిక్"
+  ],
+  "variants": [
+   {
+    "sku": "ORG-HUMI-1LT",
+    "size": "1 L",
+    "price": 200,
+    "spray": [
+     1.0,
+     1.0,
+     "ml"
+    ],
+    "soil": [
+     2.0,
+     2.0,
+     "L"
+    ],
+    "image": "assets/img/p/ORG-HUMI-1LT.webp",
+    "drawn": true
+   },
+   {
+    "sku": "ORG-HUMI-25LT",
+    "size": "25 L",
+    "price": 3000,
+    "spray": [
+     1.0,
+     1.0,
+     "ml"
+    ],
+    "soil": [
+     2.0,
+     2.0,
+     "L"
+    ],
+    "image": "assets/img/p/ORG-HUMI-25LT.webp"
+   }
+  ],
+  "hidden": false
+ },
+ {
+  "id": "hydro-gel-balls",
+  "name": "Hydro Gel (Balls)",
+  "brand": "",
+  "formula": "",
+  "category": "organic",
+  "about": "Gel beads that soak up water and release it slowly near the roots.",
+  "helps": [
+   "stress",
+   "soil"
+  ],
+  "keywords": [
+   "HYDRO GEL (Balls) 1KG"
+  ],
+  "variants": [
+   {
+    "sku": "ORG-HUMI-GEL-1KG",
+    "size": "1 kg",
+    "price": 500,
+    "spray": null,
+    "soil": null,
+    "image": "assets/img/p/ORG-HUMI-GEL-1KG.webp"
+   }
+  ],
+  "hidden": false,
+  "youtube": [
+   "SzvIApBx2Bw"
+  ]
+ },
+ {
+  "id": "karanji-oil-with-emulsifier",
+  "name": "Karanji Oil (with Emulsifier)",
+  "brand": "",
+  "formula": "",
+  "category": "organic",
+  "about": "Mixes oils such as neem oil evenly into spray water.",
+  "helps": [
+   "spray"
+  ],
+  "keywords": [
+   "KARANJI OIL (with Emulsifier) 1LT",
+   "kanuga",
+   "కానుగ"
+  ],
+  "variants": [
+   {
+    "sku": "ORG-KARA-1LT",
+    "size": "1 L",
+    "price": 350,
+    "spray": [
+     3.0,
+     5.0,
+     "ml"
+    ],
+    "soil": null,
+    "image": "assets/img/p/ORG-KARA-1LT.webp"
+   }
+  ],
+  "hidden": false
+ },
+ {
+  "id": "neem-oil-with-emulsifier",
+  "name": "Neem Oil (with Emulsifier)",
+  "brand": "",
+  "formula": "",
+  "category": "organic",
+  "about": "Mixes oils such as neem oil evenly into spray water.",
+  "helps": [
+   "spray"
+  ],
+  "keywords": [
+   "NEEM OIL (with Emulsifier) 1LT",
+   "vepa",
+   "వేప",
+   "వేపనూనె"
+  ],
+  "variants": [
+   {
+    "sku": "ORG-NEEM-1LT",
+    "size": "1 L",
+    "price": 400,
+    "spray": [
+     3.0,
+     5.0,
+     "ml"
+    ],
+    "soil": null,
+    "image": "assets/img/p/ORG-NEEM-1LT.webp"
+   }
+  ],
+  "hidden": false
+ },
+ {
+  "id": "6-in-1-granules-seaweed-amino-fulvic-humic-nitrobe",
+  "name": "6-in-1 Granules (Seaweed, Amino, Fulvic, Humic, Nitrobenzene, Silicon)",
+  "brand": "",
+  "formula": "",
+  "category": "organic",
+  "about": "Soil-applied granules combining seaweed, amino, fulvic, humic and nitrobenzene.",
+  "helps": [
+   "soil",
+   "growth",
+   "roots"
+  ],
+  "keywords": [
+   "6G",
+   "SEAWEED + AMINO + FULVIC + HUMIC + NITROBENZ + SILICON combi mix 5KG",
+   "humik",
+   "హ్యూమిక్",
+   "sea weed",
+   "సీవీడ్",
+   "నాచు",
+   "అమైనో",
+   "ఫుల్విక్"
+  ],
+  "variants": [
+   {
+    "sku": "ORG-COMB-6G-5KG",
+    "size": "5 kg",
+    "price": 450,
+    "spray": null,
+    "soil": [
+     10.0,
+     10.0,
+     "kg"
+    ],
+    "image": "assets/img/p/ORG-COMB-6G-5KG.webp"
+   }
+  ],
+  "hidden": false
+ },
+ {
+  "id": "5-in-1-gel-seaweed-amino-fulvic-humic-nitrobenzene",
+  "name": "5-in-1 Gel (Seaweed, Amino, Fulvic, Humic, Nitrobenzene)",
+  "brand": "",
+  "formula": "",
+  "category": "organic",
+  "about": "One gel combining seaweed, amino, fulvic, humic and nitrobenzene.",
+  "helps": [
+   "growth",
+   "stress"
+  ],
+  "keywords": [
+   "5G Gel",
+   "diamond",
+   "SEAWEED + AMINO + FULVIC + HUMIC + NITROBENZ combi Gel 1KG",
+   "humik",
+   "హ్యూమిక్",
+   "sea weed",
+   "సీవీడ్",
+   "నాచు",
+   "అమైనో",
+   "ఫుల్విక్"
+  ],
+  "variants": [
+   {
+    "sku": "ORG-COMB-5GGEL-1KG",
+    "size": "1 kg",
+    "price": 300,
+    "spray": null,
+    "soil": null,
+    "image": "assets/img/p/ORG-COMB-5GGEL-1KG.webp"
+   }
+  ],
+  "hidden": false
+ },
+ {
+  "id": "5-in-1-granules-seaweed-amino-fulvic-humic-nitrobe",
+  "name": "5-in-1 Granules (Seaweed, Amino, Fulvic, Humic, Nitrobenzene)",
+  "brand": "",
+  "formula": "",
+  "category": "organic",
+  "about": "Soil-applied granules combining seaweed, amino, fulvic, humic and nitrobenzene.",
+  "helps": [
+   "soil",
+   "growth",
+   "roots"
+  ],
+  "keywords": [
+   "5G",
+   "SEAWEED + AMINO + FULVIC + HUMIC + NITROBENZ combi mix 5KG",
+   "humik",
+   "హ్యూమిక్",
+   "sea weed",
+   "సీవీడ్",
+   "నాచు",
+   "అమైనో",
+   "ఫుల్విక్"
+  ],
+  "variants": [
+   {
+    "sku": "ORG-COMB-5G-5KG",
+    "size": "5 kg",
+    "price": 350,
+    "spray": null,
+    "soil": [
+     10.0,
+     10.0,
+     "kg"
+    ],
+    "image": "assets/img/p/ORG-COMB-5G-5KG.webp"
+   }
+  ],
+  "hidden": false
+ },
+ {
+  "id": "seaweed-50",
+  "name": "Seaweed 50%",
+  "brand": "",
+  "formula": "",
+  "category": "organic",
+  "about": "Seaweed extract, a natural growth stimulant that supports roots, flowering and recovery from stress.",
+  "helps": [
+   "growth",
+   "stress",
+   "flowerdrop"
+  ],
+  "keywords": [
+   "Seaweed 1L",
+   "SEAWEED 50% 1LT",
+   "sea weed",
+   "సీవీడ్",
+   "నాచు"
+  ],
+  "variants": [
+   {
+    "sku": "ORG-SEAW-1LT",
+    "size": "1 L",
+    "price": 450,
+    "spray": [
+     2.0,
+     3.0,
+     "ml"
+    ],
+    "soil": null,
+    "image": "assets/img/p/ORG-SEAW-1LT.webp",
+    "drawn": true
+   }
+  ],
+  "hidden": false
+ },
+ {
+  "id": "nutri-gel",
+  "name": "Nutri Gel",
+  "brand": "Nutri Gel",
+  "formula": "Seaweed Gel",
+  "category": "organic",
+  "about": "Seaweed extract, a natural growth stimulant that supports roots, flowering and recovery from stress.",
+  "helps": [
+   "growth",
+   "stress",
+   "flowerdrop"
+  ],
+  "keywords": [
+   "Seaweed Gel",
+   "SEAWEED Gel 1KG",
+   "Nutri Gel",
+   "sea weed",
+   "సీవీడ్",
+   "నాచు"
+  ],
+  "variants": [
+   {
+    "sku": "ORG-SEAW-GEL-1KG",
+    "size": "1 kg",
+    "price": 300,
+    "spray": [
+     2.0,
+     3.0,
+     "g"
+    ],
+    "soil": [
+     1.0,
+     1.0,
+     "kg"
+    ],
+    "image": "assets/img/p/ORG-SEAW-GEL-1KG.webp"
+   }
+  ],
+  "hidden": false
+ },
+ {
+  "id": "seaweed-powder-98-indonesia",
+  "name": "Seaweed Powder 98% (Indonesia)",
+  "brand": "",
+  "formula": "",
+  "category": "organic",
+  "about": "Seaweed extract, a natural growth stimulant that supports roots, flowering and recovery from stress.",
+  "helps": [
+   "growth",
+   "stress",
+   "flowerdrop"
+  ],
+  "keywords": [
+   "Seaweed Indo 20kg",
+   "SEAWEED Powder 98% (Indonesia) 20KG",
+   "Seaweed Indo 25kg",
+   "SEAWEED Powder 98% (Indonesia) 25KG",
+   "sea weed",
+   "సీవీడ్",
+   "నాచు"
+  ],
+  "variants": [
+   {
+    "sku": "ORG-SEAW-INDO-20KG",
+    "size": "20 kg",
+    "price": 6000,
+    "spray": [
+     2.0,
+     3.0,
+     "g"
+    ],
+    "soil": [
+     1.0,
+     1.0,
+     "kg"
+    ],
+    "image": "assets/img/p/ORG-SEAW-INDO-20KG.webp",
+    "drawn": true
+   },
+   {
+    "sku": "ORG-SEAW-INDO--25KG",
+    "size": "25 kg",
+    "price": 7500,
+    "spray": [
+     2.0,
+     3.0,
+     "g"
+    ],
+    "soil": [
+     1.0,
+     1.0,
+     "kg"
+    ],
+    "image": "assets/img/p/ORG-SEAW-INDO--25KG.webp"
+   }
+  ],
+  "hidden": false
+ },
+ {
+  "id": "seaweed-powder-98-norway",
+  "name": "Seaweed Powder 98% (Norway)",
+  "brand": "",
+  "formula": "",
+  "category": "organic",
+  "about": "Seaweed extract, a natural growth stimulant that supports roots, flowering and recovery from stress.",
+  "helps": [
+   "growth",
+   "stress",
+   "flowerdrop"
+  ],
+  "keywords": [
+   "Seaweed Norway",
+   "SEAWEED Powder 98% (Norway) 1KG",
+   "Seaweed Nw 20kg",
+   "SEAWEED Powder 98% (Norway) 20KG",
+   "sea weed",
+   "సీవీడ్",
+   "నాచు"
+  ],
+  "variants": [
+   {
+    "sku": "ORG-SEAW-NORW-1KG",
+    "size": "1 kg",
+    "price": 400,
+    "spray": [
+     2.0,
+     3.0,
+     "g"
+    ],
+    "soil": [
+     1.0,
+     1.0,
+     "kg"
+    ],
+    "image": "assets/img/p/ORG-SEAW-NORW-1KG.webp"
+   },
+   {
+    "sku": "ORG-SEAW-NORW-20KG",
+    "size": "20 kg",
+    "price": 8000,
+    "spray": [
+     2.0,
+     3.0,
+     "g"
+    ],
+    "soil": [
+     1.0,
+     1.0,
+     "kg"
+    ],
+    "image": "assets/img/p/ORG-SEAW-NORW-20KG.webp"
+   }
+  ],
+  "hidden": false
+ },
+ {
+  "id": "seaweed-powder-98",
+  "name": "Seaweed Powder 98%",
+  "brand": "",
+  "formula": "",
+  "category": "organic",
+  "about": "Seaweed extract, a natural growth stimulant that supports roots, flowering and recovery from stress.",
+  "helps": [
+   "growth",
+   "stress",
+   "flowerdrop"
+  ],
+  "keywords": [
+   "Seaweed",
+   "SEAWEED Powder 98% 1KG",
+   "Seaweed 25kg",
+   "SEAWEED Powder 98% 25Kg",
+   "sea weed",
+   "సీవీడ్",
+   "నాచు"
+  ],
+  "variants": [
+   {
+    "sku": "ORG-SEAW-1KG",
+    "size": "1 kg",
+    "price": 350,
+    "spray": [
+     2.0,
+     3.0,
+     "g"
+    ],
+    "soil": [
+     1.0,
+     1.0,
+     "kg"
+    ],
+    "image": "assets/img/p/ORG-SEAW-1KG.webp"
+   },
+   {
+    "sku": "ORG-SEAW-25KG",
+    "size": "25 kg",
+    "price": 6000,
+    "spray": [
+     2.0,
+     3.0,
+     "g"
+    ],
+    "soil": [
+     1.0,
+     1.0,
+     "kg"
+    ],
+    "image": "assets/img/p/ORG-SEAW-25KG.webp",
+    "drawn": true
+   }
+  ],
+  "badge": "best",
+  "hidden": false
+ },
+ {
+  "id": "stick-fast",
+  "name": "Stick Fast",
+  "brand": "Stick Fast",
+  "formula": "Silicon Spreader",
+  "category": "organic",
+  "about": "Spreader and sticker. Helps the spray spread, stick and stay on the leaf.",
+  "helps": [
+   "spray"
+  ],
+  "keywords": [
+   "SILICON SPREADER 1LT",
+   "StickyFast",
+   "silicon spreader 250ml",
+   "silicon 0.25",
+   "SILICON SPREADER 250ML"
+  ],
+  "variants": [
+   {
+    "sku": "ORG-SILI-250ML",
+    "size": "250 ml",
+    "price": 200,
+    "spray": null,
+    "soil": null,
+    "image": "assets/img/p/ORG-SILI-250ML.webp",
+    "drawn": true
+   },
+   {
+    "sku": "ORG-SILI-STI-1LT",
+    "size": "1 L",
+    "price": 500,
+    "spray": [
+     0.6,
+     0.6,
+     "ml"
+    ],
+    "soil": null,
+    "image": "assets/img/p/ORG-SILI-STI-1LT.webp"
+   }
+  ],
+  "hidden": false,
+  "youtube": [
+   "a_FwsVrxNag"
+  ]
+ },
+ {
+  "id": "abatix",
+  "name": "Abatix",
+  "brand": "Abatix",
+  "formula": "Abamectin 1.9% EC",
+  "category": "pesticides",
+  "about": "Used against mites and leaf miners.",
+  "helps": [
+   "mites",
+   "sucking"
+  ],
+  "keywords": [
+   "ABAMECTIN 1.9% EC 1LT"
+  ],
+  "variants": [
+   {
+    "sku": "PEST-ABAM-1LT",
+    "size": "1 L",
+    "price": 1000,
+    "spray": [
+     0.5,
+     1.0,
+     "ml"
+    ],
+    "soil": null,
+    "image": "assets/img/p/PEST-ABAM-1LT.webp"
+   }
+  ],
+  "hidden": false
+ },
+ {
+  "id": "atank",
+  "name": "Atank",
+  "brand": "Atank",
+  "formula": "Acephate 75% SP",
+  "category": "pesticides",
+  "about": "Systemic insecticide for sucking and chewing pests.",
+  "helps": [
+   "sucking",
+   "caterpillar"
+  ],
+  "keywords": [
+   "Atank",
+   "ACEPHATE 75% SP 1KG"
+  ],
+  "variants": [
+   {
+    "sku": "PEST-ACEP-1KG",
+    "size": "1 kg",
+    "price": 500,
+    "spray": [
+     1.0,
+     2.0,
+     "g"
+    ],
+    "soil": null,
+    "image": "assets/img/p/PEST-ACEP-1KG.webp"
+   }
+  ],
+  "hidden": false
+ },
+ {
+  "id": "aceta-green",
+  "name": "Aceta Green",
+  "brand": "Aceta Green",
+  "formula": "Acetamiprid 20% SP",
+  "category": "pesticides",
+  "about": "Systemic insecticide for aphids, jassids and whitefly.",
+  "helps": [
+   "sucking"
+  ],
+  "keywords": [
+   "ACETAMIPRIDE 20% SP 1KG",
+   "AcetaGreen"
+  ],
+  "variants": [
+   {
+    "sku": "PEST-ACET-ACE-1KG",
+    "size": "1 kg",
+    "price": 750,
+    "spray": [
+     1.0,
+     2.0,
+     "g"
+    ],
+    "soil": null,
+    "image": "assets/img/p/PEST-ACET-ACE-1KG.webp"
+   }
+  ],
+  "hidden": false
+ },
+ {
+  "id": "excellent",
+  "name": "Excellent",
+  "brand": "Excellent",
+  "formula": "Bifenthrin 10% EC",
+  "category": "pesticides",
+  "about": "Contact insecticide used against caterpillars, whitefly and termites.",
+  "helps": [
+   "caterpillar",
+   "sucking"
+  ],
+  "keywords": [
+   "BIFENTHRIN 10% EC 1LT",
+   "Excellent"
+  ],
+  "variants": [
+   {
+    "sku": "PEST-BIFE-EXC-1LT",
+    "size": "1 L",
+    "price": 550,
+    "spray": [
+     1.0,
+     2.0,
+     "ml"
+    ],
+    "soil": null,
+    "image": "assets/img/p/PEST-BIFE-EXC-1LT.webp"
+   }
+  ],
+  "hidden": false
+ },
+ {
+  "id": "green-don",
+  "name": "Green Don",
+  "brand": "Green Don",
+  "formula": "Cartap Hydrochloride 50% SP",
+  "category": "pesticides",
+  "about": "Insecticide used mainly against stem borer and leaf folder in paddy.",
+  "helps": [
+   "caterpillar"
+  ],
+  "keywords": [
+   "CARTAP HYDROCHLORIDE 50% SP 1KG",
+   "Greendon"
+  ],
+  "variants": [
+   {
+    "sku": "PEST-CART-GRE-1KG",
+    "size": "1 kg",
+    "price": 850,
+    "spray": [
+     1.0,
+     1.0,
+     "g"
+    ],
+    "soil": null,
+    "image": "assets/img/p/PEST-CART-GRE-1KG.webp"
+   }
+  ],
+  "hidden": false
+ },
+ {
+  "id": "ramban",
+  "name": "Ramban",
+  "brand": "Ramban",
+  "formula": "Chlorantraniliprole 18.5% SC",
+  "category": "pesticides",
+  "about": "Long-acting insecticide for borers and caterpillars.",
+  "helps": [
+   "caterpillar"
+  ],
+  "keywords": [
+   "Ramban 150ml",
+   "Ramban 150",
+   "Ramban",
+   "CHLORANTRANILIPROLE 18.5% SC 150ML",
+   "Ramban 60ml",
+   "Ramban 60",
+   "CHLORANTRANILIPROLE 18.5% SC 60ML"
+  ],
+  "variants": [
+   {
+    "sku": "PEST-CHLO-RAM-60ML",
+    "size": "60 ml",
+    "price": null,
+    "spray": [
+     0.5,
+     0.8,
+     "g"
+    ],
+    "soil": null,
+    "image": "assets/img/p/PEST-CHLO-RAM-60ML.webp"
+   },
+   {
+    "sku": "PEST-CHLO-RAM-150ML",
+    "size": "150 ml",
+    "price": 600,
+    "spray": [
+     0.5,
+     0.8,
+     "g"
+    ],
+    "soil": null,
+    "image": "assets/img/p/PEST-CHLO-RAM-150ML.webp"
+   }
+  ],
+  "hidden": false
+ },
+ {
+  "id": "chloro-505",
+  "name": "Chloro 505",
+  "brand": "Chloro 505",
+  "formula": "Chlorpyriphos 50% EC + Cypermethrin 5% EC",
+  "category": "pesticides",
+  "about": "Two-way insecticide for borers, caterpillars and sucking pests.",
+  "helps": [
+   "caterpillar",
+   "sucking"
+  ],
+  "keywords": [
+   "CHLORPYRIPHOS 50% EC + CYPERMETHRIN 5% EC 1LT",
+   "Chloro 505"
+  ],
+  "variants": [
+   {
+    "sku": "PEST-CHCY-CHL-1LT",
+    "size": "1 L",
+    "price": 580,
+    "spray": [
+     1.0,
+     2.5,
+     "ml"
+    ],
+    "soil": null,
+    "image": "assets/img/p/PEST-CHCY-CHL-1LT.webp"
+   }
+  ],
+  "hidden": false
+ },
+ {
+  "id": "chloro-gold",
+  "name": "Chloro Gold",
+  "brand": "Chloro Gold",
+  "formula": "Chlorpyriphos 50% EC",
+  "category": "pesticides",
+  "about": "Contact and stomach insecticide for borers and soil insects such as termites.",
+  "helps": [
+   "caterpillar"
+  ],
+  "keywords": [
+   "CHLORPYRIPHOS 50% EC 1LT",
+   "Chloro Gold"
+  ],
+  "variants": [
+   {
+    "sku": "PEST-CHLO-CHL-1LT",
+    "size": "1 L",
+    "price": 500,
+    "spray": [
+     1.0,
+     2.5,
+     "ml"
+    ],
+    "soil": null,
+    "image": "assets/img/p/PEST-CHLO-CHL-1LT.webp"
+   }
+  ],
+  "hidden": false
+ },
+ {
+  "id": "delta-green",
+  "name": "Delta Green",
+  "brand": "Delta Green",
+  "formula": "Deltamethrin 11% EC",
+  "category": "pesticides",
+  "about": "Contact insecticide for caterpillars and bollworms.",
+  "helps": [
+   "caterpillar"
+  ],
+  "keywords": [
+   "DELTAMETHRIN 11% EC 1LT",
+   "DeltaGreen"
+  ],
+  "variants": [
+   {
+    "sku": "PEST-DELT-DEL-1LT",
+    "size": "1 L",
+    "price": 1000,
+    "spray": [
+     1.0,
+     1.0,
+     "ml"
+    ],
+    "soil": null,
+    "image": "assets/img/p/PEST-DELT-DEL-1LT.webp"
+   }
+  ],
+  "hidden": false
+ },
+ {
+  "id": "dhoom",
+  "name": "Dhoom",
+  "brand": "Dhoom",
+  "formula": "Diafenthiuron 47.8% SG",
+  "category": "pesticides",
+  "about": "Used against whitefly, thrips and mites.",
+  "helps": [
+   "sucking",
+   "mites",
+   "thrips"
+  ],
+  "keywords": [
+   "DIAFENTHIURON 47.8% SG 1LT",
+   "Dhoom"
+  ],
+  "variants": [
+   {
+    "sku": "PEST-DIAF-DHO-1LT",
+    "size": "1 L",
+    "price": 2400,
+    "spray": [
+     0.5,
+     1.0,
+     "g"
+    ],
+    "soil": null,
+    "image": "assets/img/p/PEST-DIAF-DHO-1LT.webp"
+   }
+  ],
+  "hidden": false
+ },
+ {
+  "id": "dimethoate-30",
+  "name": "Dimethoate 30%",
+  "brand": "",
+  "formula": "",
+  "category": "pesticides",
+  "about": "Systemic insecticide for sucking pests.",
+  "helps": [
+   "sucking"
+  ],
+  "keywords": [
+   "DIMETHOATE 30% 1LT"
+  ],
+  "variants": [
+   {
+    "sku": "PEST-DIME-1LT",
+    "size": "1 L",
+    "price": 600,
+    "spray": null,
+    "soil": null,
+    "image": "assets/img/p/PEST-DIME-1LT.webp",
+    "drawn": true
+   }
+  ],
+  "hidden": false
+ },
+ {
+  "id": "checkmate",
+  "name": "Checkmate",
+  "brand": "Checkmate",
+  "formula": "Dinotefuran 15% + Pymetrozine 45% WG",
+  "category": "pesticides",
+  "about": "Combination used against brown planthopper in paddy.",
+  "helps": [
+   "hopper"
+  ],
+  "keywords": [
+   "check mate",
+   "DINOTEFURAN 15% + PYMETROZINE 45%WG 1KG",
+   "CheckMate"
+  ],
+  "variants": [
+   {
+    "sku": "PEST-DIPY-CHE-1KG",
+    "size": "1 kg",
+    "price": 2400,
+    "spray": [
+     0.4,
+     0.6,
+     "g"
+    ],
+    "soil": null,
+    "image": "assets/img/p/PEST-DIPY-CHE-1KG.webp"
+   }
+  ],
+  "hidden": false
+ },
+ {
+  "id": "aura",
+  "name": "Aura",
+  "brand": "Aura",
+  "formula": "Dinotefuran 15% + Pymetrozine 45% WG",
+  "category": "pesticides",
+  "about": "Combination used against brown planthopper in paddy.",
+  "helps": [
+   "hopper"
+  ],
+  "keywords": [
+   "DINOTEFURAN 15% + PYMETROZINE 45%WG 1KG",
+   "Aura"
+  ],
+  "variants": [
+   {
+    "sku": "PEST-DIPY-AUR-1KG",
+    "size": "1 kg",
+    "price": 2400,
+    "spray": [
+     0.4,
+     0.6,
+     "g"
+    ],
+    "soil": null,
+    "image": "assets/img/p/PEST-DIPY-AUR-1KG.webp"
+   }
+  ],
+  "hidden": false
+ },
+ {
+  "id": "shinewell",
+  "name": "Shinewell",
+  "brand": "Shinewell",
+  "formula": "Dinotefuran 20% SG",
+  "category": "pesticides",
+  "about": "Systemic insecticide for planthoppers and other sucking pests.",
+  "helps": [
+   "hopper",
+   "sucking"
+  ],
+  "keywords": [
+   "DINOTEFURAN 20%SG 1KG",
+   "ShineWell"
+  ],
+  "variants": [
+   {
+    "sku": "PEST-DINO-SHI-1KG",
+    "size": "1 kg",
+    "price": 1200,
+    "spray": [
+     0.5,
+     0.5,
+     "g"
+    ],
+    "soil": null,
+    "image": "assets/img/p/PEST-DINO-SHI-1KG.webp"
+   }
+  ],
+  "hidden": false
+ },
+ {
+  "id": "green-claim",
+  "name": "Green Claim",
+  "brand": "Green Claim",
+  "formula": "Emamectin Benzoate 5% SG",
+  "category": "pesticides",
+  "about": "Used against fruit borers and caterpillars in vegetables, cotton and pulses.",
+  "helps": [
+   "caterpillar"
+  ],
+  "keywords": [
+   "Green claim",
+   "Green cliam",
+   "EMAMECTIN BENZOATE 5%SG 1KG",
+   "GreenClaim"
+  ],
+  "variants": [
+   {
+    "sku": "PEST-EMAM-GRE-1KG",
+    "size": "1 kg",
+    "price": 1400,
+    "spray": [
+     0.5,
+     1.0,
+     "g"
+    ],
+    "soil": null,
+    "image": "assets/img/p/PEST-EMAM-GRE-1KG.webp"
+   }
+  ],
+  "hidden": false
+ },
+ {
+  "id": "chamatkar",
+  "name": "Chamatkar",
+  "brand": "Chamatkar",
+  "formula": "Ethion 40% + Cypermethrin 5% EC",
+  "category": "pesticides",
+  "about": "Combination insecticide and miticide for bollworms, sucking pests and mites.",
+  "helps": [
+   "caterpillar",
+   "sucking",
+   "mites"
+  ],
+  "keywords": [
+   "ETHION 40% + CYPERMETHRIN 5% EC 1LT",
+   "Chamatkar"
+  ],
+  "variants": [
+   {
+    "sku": "PEST-ETCY-CHA-1LT",
+    "size": "1 L",
+    "price": 550,
+    "spray": [
+     1.0,
+     2.5,
+     "ml"
+    ],
+    "soil": null,
+    "image": "assets/img/p/PEST-ETCY-CHA-1LT.webp"
+   }
+  ],
+  "hidden": false
+ },
+ {
+  "id": "superhit",
+  "name": "Superhit",
+  "brand": "Superhit",
+  "formula": "Fipronil 40% + Imidacloprid 40% WG",
+  "category": "pesticides",
+  "about": "Combination of two insecticides, used against white grubs and sucking pests.",
+  "helps": [
+   "sucking",
+   "thrips"
+  ],
+  "keywords": [
+   "SuperHit",
+   "Super Hit",
+   "FIPRONIL 40% + IMIDACLOPRID 40% WG 1KG",
+   "Superhit"
+  ],
+  "variants": [
+   {
+    "sku": "PEST-FIIM-SUP-1KG",
+    "size": "1 kg",
+    "price": 5000,
+    "spray": [
+     0.5,
+     0.5,
+     "g"
+    ],
+    "soil": null,
+    "image": "assets/img/p/PEST-FIIM-SUP-1KG.webp"
+   }
+  ],
+  "hidden": false
+ },
+ {
+  "id": "result-well",
+  "name": "Result Well",
+  "brand": "Result Well",
+  "formula": "Fipronil 5% SC",
+  "category": "pesticides",
+  "about": "Broad-spectrum insecticide for thrips, borers and soil insects.",
+  "helps": [
+   "thrips",
+   "caterpillar"
+  ],
+  "keywords": [
+   "FIPRONIL 5% SC 1LT",
+   "Result Well"
+  ],
+  "variants": [
+   {
+    "sku": "PEST-FIPR-RES-1LT",
+    "size": "1 L",
+    "price": 550,
+    "spray": [
+     2.0,
+     2.0,
+     "ml"
+    ],
+    "soil": null,
+    "image": "assets/img/p/PEST-FIPR-RES-1LT.webp"
+   }
+  ],
+  "hidden": false
+ },
+ {
+  "id": "mogembo",
+  "name": "Mogembo",
+  "brand": "Mogembo",
+  "formula": "Fipronil 80% WG",
+  "category": "pesticides",
+  "about": "Broad-spectrum insecticide for thrips, borers and soil insects.",
+  "helps": [
+   "thrips",
+   "caterpillar"
+  ],
+  "keywords": [
+   "FIPRONIL 80% WG 1KG",
+   "Mogembo"
+  ],
+  "variants": [
+   {
+    "sku": "PEST-FIPR-MOG-1KG",
+    "size": "1 kg",
+    "price": 5500,
+    "spray": [
+     0.3,
+     0.4,
+     "g"
+    ],
+    "soil": null,
+    "image": "assets/img/p/PEST-FIPR-MOG-1KG.webp"
+   }
+  ],
+  "hidden": false
+ },
+ {
+  "id": "green-mida",
+  "name": "Green Mida",
+  "brand": "Green Mida",
+  "formula": "Imidacloprid 17.8% SL",
+  "category": "pesticides",
+  "about": "Systemic insecticide for aphids, jassids, thrips and hoppers.",
+  "helps": [
+   "sucking",
+   "thrips",
+   "hopper"
+  ],
+  "keywords": [
+   "IMIDACLOPRIDE 17.8% SI 1LT",
+   "Greenmida"
+  ],
+  "variants": [
+   {
+    "sku": "PEST-IMID-CONF-1LT",
+    "size": "1 L",
+    "price": 800,
+    "spray": [
+     0.5,
+     1.0,
+     "ml"
+    ],
+    "soil": null,
+    "image": "assets/img/p/PEST-IMID-CONF-1LT.webp"
+   }
+  ],
+  "hidden": false
+ },
+ {
+  "id": "green-pride",
+  "name": "Green Pride",
+  "brand": "Green Pride",
+  "formula": "Imidacloprid 30.5% SC",
+  "category": "pesticides",
+  "about": "Systemic insecticide for aphids, jassids, thrips and hoppers.",
+  "helps": [
+   "sucking",
+   "thrips",
+   "hopper"
+  ],
+  "keywords": [
+   "IMIDACLOPRIDE 30.5% SC 1LT",
+   "Greenpride"
+  ],
+  "variants": [
+   {
+    "sku": "PEST-IMID-SUPCONF-1LT",
+    "size": "1 L",
+    "price": 1200,
+    "spray": [
+     0.5,
+     1.0,
+     "ml"
+    ],
+    "soil": null,
+    "image": "assets/img/p/PEST-IMID-SUPCONF-1LT.webp"
+   }
+  ],
+  "hidden": false
+ },
+ {
+  "id": "imidone",
+  "name": "Imidone",
+  "brand": "Imidone",
+  "formula": "Imidacloprid 70% WG",
+  "category": "pesticides",
+  "about": "Systemic insecticide for aphids, jassids, thrips and hoppers.",
+  "helps": [
+   "sucking",
+   "thrips",
+   "hopper"
+  ],
+  "keywords": [
+   "IMIDACLOPRIDE 70%WG 1KG",
+   "Imidone"
+  ],
+  "variants": [
+   {
+    "sku": "PEST-IMID-1KG",
+    "size": "1 kg",
+    "price": 2000,
+    "spray": [
+     0.3,
+     0.5,
+     "g"
+    ],
+    "soil": null,
+    "image": "assets/img/p/PEST-IMID-1KG.webp"
+   }
+  ],
+  "hidden": false
+ },
+ {
+  "id": "remote",
+  "name": "Remote",
+  "brand": "Remote",
+  "formula": "Indoxacarb 14.5% SC",
+  "category": "pesticides",
+  "about": "Insecticide for caterpillars, bollworms and fruit borers.",
+  "helps": [
+   "caterpillar"
+  ],
+  "keywords": [
+   "INDOXA CARB 14.5% SC 1LT",
+   "Remote"
+  ],
+  "variants": [
+   {
+    "sku": "PEST-INDO-REM-1LT",
+    "size": "1 L",
+    "price": 1600,
+    "spray": null,
+    "soil": null,
+    "image": "assets/img/p/PEST-INDO-REM-1LT.webp"
+   }
+  ],
+  "hidden": false
+ },
+ {
+  "id": "vajra",
+  "name": "Vajra",
+  "brand": "Vajra",
+  "formula": "Novaluron 5.25% + Indoxacarb 4.5% SC",
+  "category": "pesticides",
+  "about": "Combination insecticide for borers and caterpillars.",
+  "helps": [
+   "caterpillar"
+  ],
+  "keywords": [
+   "NOVALURON 5.25% + INDOXACARB 4.5% SC 1KG",
+   "Vajra"
+  ],
+  "variants": [
+   {
+    "sku": "PEST-NOVINDO-VAJ-1KG",
+    "size": "1 kg",
+    "price": 2000,
+    "spray": null,
+    "soil": null,
+    "image": "assets/img/p/PEST-NOVINDO-VAJ-1KG.webp"
+   }
+  ],
+  "hidden": false
+ },
+ {
+  "id": "lamda-super-green",
+  "name": "Lamda Super Green",
+  "brand": "Lamda Super Green",
+  "formula": "Lambda Cyhalothrin 5% EC",
+  "category": "pesticides",
+  "about": "Contact insecticide for caterpillars and sucking pests.",
+  "helps": [
+   "caterpillar",
+   "sucking"
+  ],
+  "keywords": [
+   "LAMBDA CYHALOTHRIN 5% EC 1LT",
+   "Lamda Super Green"
+  ],
+  "variants": [
+   {
+    "sku": "PEST-LAMB-LAM-1LT",
+    "size": "1 L",
+    "price": 450,
+    "spray": [
+     1.0,
+     2.0,
+     "ml"
+    ],
+    "soil": null,
+    "image": "assets/img/p/PEST-LAMB-LAM-1LT.webp"
+   }
+  ],
+  "hidden": false
+ },
+ {
+  "id": "monoside",
+  "name": "Monoside",
+  "brand": "Monoside",
+  "formula": "Monocrotophos 36%",
+  "category": "pesticides",
+  "about": "Restricted insecticide. Not for vegetables. Speak to us before asking for this product.",
+  "helps": [],
+  "keywords": [
+   "MONOCROTOPHOS 36% 1LT",
+   "MonoSide"
+  ],
+  "variants": [
+   {
+    "sku": "PEST-MONO-MON-1LT",
+    "size": "1 L",
+    "price": 500,
+    "spray": [
+     1.5,
+     2.5,
+     "ml"
+    ],
+    "soil": null,
+    "image": "assets/img/p/PEST-MONO-MON-1LT.webp"
+   }
+  ],
+  "askOnly": true,
+  "hidden": false
+ },
+ {
+  "id": "one-shot",
+  "name": "One Shot",
+  "brand": "One Shot",
+  "formula": "Novaluron 10% EC",
+  "category": "pesticides",
+  "about": "Insect growth regulator that stops caterpillars from moulting.",
+  "helps": [
+   "caterpillar"
+  ],
+  "keywords": [
+   "NOVALURON 10%EC 1LT",
+   "OneShot"
+  ],
+  "variants": [
+   {
+    "sku": "PEST-NOVA-ONE-1LT",
+    "size": "1 L",
+    "price": 2500,
+    "spray": [
+     0.5,
+     1.0,
+     "ml"
+    ],
+    "soil": null,
+    "image": "assets/img/p/PEST-NOVA-ONE-1LT.webp"
+   }
+  ],
+  "hidden": false
+ },
+ {
+  "id": "pro-green",
+  "name": "Pro Green",
+  "brand": "Pro Green",
+  "formula": "Profenofos 40% + Cypermethrin 4% EC",
+  "category": "pesticides",
+  "about": "Combination insecticide for bollworms, borers and sucking pests.",
+  "helps": [
+   "caterpillar",
+   "sucking"
+  ],
+  "keywords": [
+   "Pro green",
+   "GPro",
+   "G-Pro",
+   "PROFENOFOS 40% + CYPERMETHRIN 4% EC 1LT",
+   "Pro Green"
+  ],
+  "variants": [
+   {
+    "sku": "PEST-PRCY-PRO-1LT",
+    "size": "1 L",
+    "price": 550,
+    "spray": [
+     1.0,
+     2.5,
+     "ml"
+    ],
+    "soil": null,
+    "image": "assets/img/p/PEST-PRCY-PRO-1LT.webp"
+   }
+  ],
+  "hidden": false
+ },
+ {
+  "id": "process-green",
+  "name": "Process Green",
+  "brand": "Process Green",
+  "formula": "Profenofos 50% EC",
+  "category": "pesticides",
+  "about": "Insecticide for bollworms, thrips and mites.",
+  "helps": [
+   "caterpillar",
+   "thrips",
+   "mites"
+  ],
+  "keywords": [
+   "Process Green",
+   "PROFENOFOS 50% EC 1 LT"
+  ],
+  "variants": [
+   {
+    "sku": "PEST-PROF-PRO-1LT",
+    "size": "1 L",
+    "price": 500,
+    "spray": [
+     1.0,
+     2.0,
+     "ml"
+    ],
+    "soil": null,
+    "image": "assets/img/p/PEST-PROF-PRO-1LT.webp"
+   }
+  ],
+  "hidden": false
+ },
+ {
+  "id": "g-pro",
+  "name": "G-Pro",
+  "brand": "G-Pro",
+  "formula": "Propargite 57% EC",
+  "category": "pesticides",
+  "about": "Miticide used against red spider mites.",
+  "helps": [
+   "mites"
+  ],
+  "keywords": [
+   "PROPARGITE 57% EC",
+   "GPro"
+  ],
+  "variants": [
+   {
+    "sku": "PEST-PROP-GPRO-1LT",
+    "size": "1 L",
+    "price": 1000,
+    "spray": [
+     1.0,
+     1.5,
+     "ml"
+    ],
+    "soil": null,
+    "image": "assets/img/p/PEST-PROP-GPRO-1LT.webp"
+   }
+  ],
+  "hidden": false
+ },
+ {
+  "id": "wajir",
+  "name": "Wajir",
+  "brand": "Wajir",
+  "formula": "Pymetrozine 50% WG",
+  "category": "pesticides",
+  "about": "Stops planthoppers and aphids from feeding.",
+  "helps": [
+   "hopper",
+   "sucking"
+  ],
+  "keywords": [
+   "PYMETROZINE 50% WG 1KG",
+   "Wajir"
+  ],
+  "variants": [
+   {
+    "sku": "PEST-PYME-WAJ-1KG",
+    "size": "1 kg",
+    "price": 2000,
+    "spray": [
+     0.4,
+     0.8,
+     "g"
+    ],
+    "soil": null,
+    "image": "assets/img/p/PEST-PYME-WAJ-1KG.webp"
+   }
+  ],
+  "hidden": false
+ },
+ {
+  "id": "planet",
+  "name": "Planet",
+  "brand": "Planet",
+  "formula": "Pyriproxyfen 10% + Bifenthrin 10% EC",
+  "category": "pesticides",
+  "about": "Contact insecticide used against caterpillars, whitefly and termites.",
+  "helps": [
+   "caterpillar",
+   "sucking"
+  ],
+  "keywords": [
+   "PYRIPROXYFEN 10% + BIFENTHRIN 10% EC 1LT",
+   "Planet"
+  ],
+  "variants": [
+   {
+    "sku": "PEST-PYBI-PLA-1LT",
+    "size": "1 L",
+    "price": 900,
+    "spray": [
+     1.0,
+     2.0,
+     "ml"
+    ],
+    "soil": null,
+    "image": "assets/img/p/PEST-PYBI-PLA-1LT.webp"
+   }
+  ],
+  "hidden": false
+ },
+ {
+  "id": "bond",
+  "name": "Bond",
+  "brand": "Bond",
+  "formula": "Thiamethoxam 12.6% + Lambda Cyhalothrin 9.5% SC",
+  "category": "pesticides",
+  "about": "Combination insecticide for sucking pests, thrips and caterpillars.",
+  "helps": [
+   "sucking",
+   "thrips",
+   "caterpillar"
+  ],
+  "keywords": [
+   "THIAMETHOXAM - 12.6% + LAMBDA CYHALOTHRIN -9.5% SC 1LT",
+   "Bond"
+  ],
+  "variants": [
+   {
+    "sku": "PEST-THLA-BON-1LT",
+    "size": "1 L",
+    "price": 1400,
+    "spray": [
+     1.0,
+     1.0,
+     "ml"
+    ],
+    "soil": null,
+    "image": "assets/img/p/PEST-THLA-BON-1LT.webp"
+   }
+  ],
+  "hidden": false
+ },
+ {
+  "id": "greentera",
+  "name": "Greentera",
+  "brand": "Greentera",
+  "formula": "Thiamethoxam 25% WG",
+  "category": "pesticides",
+  "about": "Systemic insecticide for aphids, jassids, whitefly and hoppers.",
+  "helps": [
+   "sucking",
+   "hopper"
+  ],
+  "keywords": [
+   "THIMETHOXAM 25% WG 1KG",
+   "GreenTera"
+  ],
+  "variants": [
+   {
+    "sku": "PEST-THIM-GRE-1KG",
+    "size": "1 kg",
+    "price": 700,
+    "spray": [
+     1.0,
+     1.0,
+     "g"
+    ],
+    "soil": null,
+    "image": "assets/img/p/PEST-THIM-GRE-1KG.webp"
+   }
+  ],
+  "hidden": false
+ },
+ {
+  "id": "super-75",
+  "name": "Super 75",
+  "brand": "Super 75",
+  "formula": "Thiamethoxam 75% WG",
+  "category": "pesticides",
+  "about": "Systemic insecticide for aphids, jassids, whitefly and hoppers.",
+  "helps": [
+   "sucking",
+   "hopper"
+  ],
+  "keywords": [
+   "THIMETHOXAM 75% WG 1KG",
+   "Super75"
+  ],
+  "variants": [
+   {
+    "sku": "PEST-THIM-SUP-1KG",
+    "size": "1 kg",
+    "price": 1300,
+    "spray": [
+     0.4,
+     0.7,
+     "g"
+    ],
+    "soil": null,
+    "image": "assets/img/p/PEST-THIM-SUP-1KG.webp"
+   }
+  ],
+  "hidden": false
+ },
+ {
+  "id": "wellgen",
+  "name": "Wellgen",
+  "brand": "Wellgen",
+  "formula": "Tolfenpyrad 15% EC",
+  "category": "pesticides",
+  "about": "Used against thrips, hoppers and diamondback moth.",
+  "helps": [
+   "thrips",
+   "sucking",
+   "caterpillar"
+  ],
+  "keywords": [
+   "Toll",
+   "TOLFENPYRAD 15% EC 1LT",
+   "Welfen"
+  ],
+  "variants": [
+   {
+    "sku": "PEST-TOLF-WEL-1LT",
+    "size": "1 L",
+    "price": 1500,
+    "spray": [
+     1.0,
+     1.0,
+     "ml"
+    ],
+    "soil": null,
+    "image": "assets/img/p/PEST-TOLF-WEL-1LT.webp"
+   }
+  ],
+  "hidden": false
+ },
+ {
+  "id": "6-benzyl-adenine-6-ba",
+  "name": "6-Benzyl Adenine (6-BA)",
+  "brand": "",
+  "formula": "",
+  "category": "pgr",
+  "about": "Technical-grade cytokinin (6-BA). Sold by the gram for making growth solutions.",
+  "helps": [
+   "growth",
+   "flowerdrop"
+  ],
+  "keywords": [
+   "6 BENZYL ADENINE 1GM",
+   "6BA - CytoKinins"
+  ],
+  "variants": [
+   {
+    "sku": "PGRS-BENZ-6BA-1GM",
+    "size": "per gram",
+    "price": 12,
+    "spray": null,
+    "soil": null,
+    "min": 50,
+    "step": 50,
+    "start": 100,
+    "image": "assets/img/p/PGRS-BENZ-6BA-1GM.webp"
+   }
+  ],
+  "hidden": false
+ },
+ {
+  "id": "fruit-fix",
+  "name": "Fruit Fix",
+  "brand": "Fruit Fix",
+  "formula": "Alpha Naphthyl Acetic Acid (NAA) 4.5% SL",
+  "category": "pgr",
+  "about": "Plant growth regulator used to reduce flower and fruit drop.",
+  "helps": [
+   "flowerdrop"
+  ],
+  "keywords": [
+   "ALPHA NAPTHYLAL ACETIC ACID 4.5% SL 1LT",
+   "FruitFix"
+  ],
+  "variants": [
+   {
+    "sku": "PGRS-ALPH-FRU-1LT",
+    "size": "1 L",
+    "price": 400,
+    "spray": [
+     0.2,
+     0.2,
+     "ml"
+    ],
+    "soil": null,
+    "image": "assets/img/p/PGRS-ALPH-FRU-1LT.webp"
+   }
+  ],
+  "hidden": false
+ },
+ {
+  "id": "color-rich",
+  "name": "Color Rich",
+  "brand": "",
+  "formula": "",
+  "category": "pgr",
+  "about": "Spray used at maturity for even fruit colour.",
+  "helps": [
+   "fruitcolour"
+  ],
+  "keywords": [
+   "COLOR RICH 1LT"
+  ],
+  "variants": [
+   {
+    "sku": "PGRS-COLO-1LT",
+    "size": "1 L",
+    "price": 500,
+    "spray": [
+     2.0,
+     3.0,
+     "ml"
+    ],
+    "soil": null,
+    "image": "assets/img/p/PGRS-COLO-1LT.webp"
+   }
+  ],
+  "hidden": false,
+  "youtube": [
+   "muWjD-t_6LA"
+  ]
+ },
+ {
+  "id": "ethical",
+  "name": "Ethical",
+  "brand": "Ethical",
+  "formula": "Ethephon 39% SL",
+  "category": "pgr",
+  "about": "Growth regulator used for even ripening, colour and flower induction.",
+  "helps": [
+   "fruitcolour"
+  ],
+  "keywords": [
+   "ETHEPHON 39% SL 1LT",
+   "Ethical"
+  ],
+  "variants": [
+   {
+    "sku": "PGRS-ETHE-ETH-1LT",
+    "size": "1 L",
+    "price": 700,
+    "spray": [
+     2.0,
+     2.0,
+     "ml"
+    ],
+    "soil": null,
+    "image": "assets/img/p/PGRS-ETHE-ETH-1LT.webp",
+    "drawn": true
+   }
+  ],
+  "hidden": false
+ },
+ {
+  "id": "flower-booster",
+  "name": "Flower Booster",
+  "brand": "",
+  "formula": "",
+  "category": "pgr",
+  "about": "Spray used at the flowering stage for more flowers.",
+  "helps": [
+   "flowerdrop"
+  ],
+  "keywords": [
+   "FLOWER BOOSTER 1LT"
+  ],
+  "variants": [
+   {
+    "sku": "PGRS-FLOW-1LT",
+    "size": "1 L",
+    "price": 450,
+    "spray": [
+     2.0,
+     3.0,
+     "ml"
+    ],
+    "soil": null,
+    "image": "assets/img/p/PGRS-FLOW-1LT.webp"
+   }
+  ],
+  "hidden": false,
+  "youtube": [
+   "RC_fmoiGDGo"
+  ]
+ },
+ {
+  "id": "gibpro",
+  "name": "Gibpro",
+  "brand": "Gibpro",
+  "formula": "Gibberellic Acid 0.001% (Vitamins)",
+  "category": "pgr",
+  "about": "Gibberellic acid, a plant hormone for growth, flowering and fruit size.",
+  "helps": [
+   "growth",
+   "fruitsize"
+  ],
+  "keywords": [
+   "GA3",
+   "GIBBERALIC ACID 0.001% (VITAMINS) 1LT",
+   "GibPro",
+   "ga3",
+   "gibberellin"
+  ],
+  "variants": [
+   {
+    "sku": "PGRS-GIBB-PRO-1LT",
+    "size": "1 L",
+    "price": 350,
+    "spray": [
+     2.0,
+     3.0,
+     "ml"
+    ],
+    "soil": null,
+    "image": "assets/img/p/PGRS-GIBB-PRO-1LT.webp"
+   }
+  ],
+  "hidden": false,
+  "youtube": [
+   "cFXYfpIQO7k"
+  ]
+ },
+ {
+  "id": "gib-green",
+  "name": "Gib Green",
+  "brand": "Gib Green",
+  "formula": "Gibberellic Acid 0.001%",
+  "category": "pgr",
+  "about": "Gibberellic acid, a plant hormone for growth, flowering and fruit size.",
+  "helps": [
+   "growth",
+   "fruitsize"
+  ],
+  "keywords": [
+   "GA3",
+   "GIBBERALIC ACID 0.001% 1LT",
+   "GibGreen",
+   "ga3",
+   "gibberellin"
+  ],
+  "variants": [
+   {
+    "sku": "PGRS-GIBB-GREN-1LT",
+    "size": "1 L",
+    "price": 300,
+    "spray": [
+     2.0,
+     3.0,
+     "ml"
+    ],
+    "soil": null,
+    "image": "assets/img/p/PGRS-GIBB-GREN-1LT.webp"
+   }
+  ],
+  "hidden": false,
+  "youtube": [
+   "cFXYfpIQO7k"
+  ]
+ },
+ {
+  "id": "gibberellic-acid-90",
+  "name": "Gibberellic Acid 90%",
+  "brand": "",
+  "formula": "",
+  "category": "pgr",
+  "about": "Technical-grade gibberellic acid (GA3). Sold by the gram for making growth solutions.",
+  "helps": [
+   "growth",
+   "fruitsize"
+  ],
+  "keywords": [
+   "GIBBERALIC ACID 90% 1GM",
+   "GibGerman",
+   "ga3",
+   "gibberellin"
+  ],
+  "variants": [
+   {
+    "sku": "PGRS-GIBB-GERM-1GM",
+    "size": "per gram",
+    "price": 30,
+    "spray": null,
+    "soil": null,
+    "min": 50,
+    "step": 50,
+    "start": 100,
+    "image": "assets/img/p/PGRS-GIBB-GERM-1GM.webp"
+   }
+  ],
+  "hidden": false
+ },
+ {
+  "id": "indole-butyric-acid-iba",
+  "name": "Indole Butyric Acid (IBA)",
+  "brand": "",
+  "formula": "",
+  "category": "pgr",
+  "about": "Technical-grade rooting hormone. Sold by the gram.",
+  "helps": [
+   "roots"
+  ],
+  "keywords": [
+   "INDOLE BUTYRIC ACID 1GM",
+   "IBA"
+  ],
+  "variants": [
+   {
+    "sku": "PGRS-INDO-IBA-1GM",
+    "size": "per gram",
+    "price": 15,
+    "spray": null,
+    "soil": null,
+    "min": 50,
+    "step": 50,
+    "start": 100,
+    "image": "assets/img/p/PGRS-INDO-IBA-1GM.webp"
+   }
+  ],
+  "hidden": false
+ },
+ {
+  "id": "mango-booster",
+  "name": "Mango Booster",
+  "brand": "",
+  "formula": "",
+  "category": "pgr",
+  "about": "Growth spray for mango.",
+  "helps": [
+   "fruitsize",
+   "flowerdrop"
+  ],
+  "keywords": [
+   "MANGO BOOSTER 1LT",
+   "మామిడి",
+   "mamidi"
+  ],
+  "variants": [
+   {
+    "sku": "PGRS-MANG-1LT",
+    "size": "1 L",
+    "price": 450,
+    "spray": [
+     3.0,
+     3.0,
+     "ml"
+    ],
+    "soil": null,
+    "image": "assets/img/p/PGRS-MANG-1LT.webp"
+   }
+  ],
+  "hidden": false
+ },
+ {
+  "id": "natca-99",
+  "name": "NATCA 99%",
+  "brand": "",
+  "formula": "",
+  "category": "pgr",
+  "about": "Technical-grade growth stimulant. Sold by the gram.",
+  "helps": [
+   "growth",
+   "stress"
+  ],
+  "keywords": [
+   "NATCA 99% 1GM"
+  ],
+  "variants": [
+   {
+    "sku": "PGRS-NATC-1GM",
+    "size": "per gram",
+    "price": 8,
+    "spray": null,
+    "soil": null,
+    "min": 50,
+    "step": 50,
+    "start": 100,
+    "image": "assets/img/p/PGRS-NATC-1GM.webp"
+   }
+  ],
+  "hidden": false
+ },
+ {
+  "id": "boom-plus",
+  "name": "Boom Plus",
+  "brand": "Boom Plus",
+  "formula": "Nitrobenzene 35%",
+  "category": "pgr",
+  "about": "Growth stimulant used to encourage flowering.",
+  "helps": [
+   "flowerdrop",
+   "growth"
+  ],
+  "keywords": [
+   "Boom Plus",
+   "NITRO BENZENE 35% 1LT",
+   "BoomPlus"
+  ],
+  "variants": [
+   {
+    "sku": "PGRS-NITR-BOO-1LT",
+    "size": "1 L",
+    "price": 300,
+    "spray": [
+     2.0,
+     3.0,
+     "ml"
+    ],
+    "soil": null,
+    "image": "assets/img/p/PGRS-NITR-BOO-1LT.webp"
+   }
+  ],
+  "hidden": false,
+  "youtube": [
+   "DTVlzn8Gwec"
+  ]
+ },
+ {
+  "id": "ortho-salicylic-acid-3-osa",
+  "name": "Ortho Salicylic Acid 3% (OSA)",
+  "brand": "",
+  "formula": "",
+  "category": "pgr",
+  "about": "Spray that supports the crop under heat, water and disease stress.",
+  "helps": [
+   "stress"
+  ],
+  "keywords": [
+   "ORTHO SALICYLIC ACID 3% 1LT",
+   "OSA"
+  ],
+  "variants": [
+   {
+    "sku": "PGRS-ORTH-OSA-1LT",
+    "size": "1 L",
+    "price": 600,
+    "spray": [
+     2.0,
+     3.0,
+     "ml"
+    ],
+    "soil": [
+     1.0,
+     1.0,
+     "L"
+    ],
+    "image": "assets/img/p/PGRS-ORTH-OSA-1LT.webp"
+   }
+  ],
+  "hidden": false,
+  "youtube": [
+   "1nPaO5Ug-9M"
+  ]
+ },
+ {
+  "id": "mango-star",
+  "name": "Mango Star",
+  "brand": "Mango Star",
+  "formula": "Paclobutrazol 23% SC",
+  "category": "pgr",
+  "about": "Growth retardant used in mango to control leafy growth and encourage flowering.",
+  "helps": [
+   "flowerdrop"
+  ],
+  "keywords": [
+   "PACLOBUTRAZOLE 23% SC 1LT",
+   "Mango Star",
+   "మామిడి",
+   "mamidi"
+  ],
+  "variants": [
+   {
+    "sku": "PGRS-PACL-MAN-ST-1LT",
+    "size": "1 L",
+    "price": 1000,
+    "spray": null,
+    "soil": null,
+    "image": "assets/img/p/PGRS-PACL-MAN-ST-1LT.webp"
+   }
+  ],
+  "hidden": false
+ },
+ {
+  "id": "mango-star-plus",
+  "name": "Mango Star Plus",
+  "brand": "Mango Star Plus",
+  "formula": "Paclobutrazol 23% SC",
+  "category": "pgr",
+  "about": "Growth retardant used in mango to control leafy growth and encourage flowering.",
+  "helps": [
+   "flowerdrop"
+  ],
+  "keywords": [
+   "PACLOBUTRAZOLE 23% SC 1LT",
+   "Mango Star Plus",
+   "మామిడి",
+   "mamidi"
+  ],
+  "variants": [
+   {
+    "sku": "PGRS-PACL-MAN-STPL-1LT",
+    "size": "1 L",
+    "price": 1350,
+    "spray": null,
+    "soil": null,
+    "image": "assets/img/p/PGRS-PACL-MAN-STPL-1LT.webp"
+   }
+  ],
+  "hidden": false
+ },
+ {
+  "id": "bonzi-plus",
+  "name": "Bonzi Plus",
+  "brand": "Bonzi Plus",
+  "formula": "Paclobutrazol 23% SC",
+  "category": "pgr",
+  "about": "Growth retardant used in mango to control leafy growth and encourage flowering.",
+  "helps": [
+   "flowerdrop"
+  ],
+  "keywords": [
+   "PACLOBUTRAZOLE 23% SC 1LT",
+   "Bonzi"
+  ],
+  "variants": [
+   {
+    "sku": "PGRS-PACL-BON-1LT",
+    "size": "1 L",
+    "price": 1350,
+    "spray": null,
+    "soil": null,
+    "image": "assets/img/p/PGRS-PACL-BON-1LT.webp"
+   }
+  ],
+  "hidden": false
+ },
+ {
+  "id": "monzi-plus",
+  "name": "Monzi Plus",
+  "brand": "Monzi Plus",
+  "formula": "Paclobutrazol 23% SC",
+  "category": "pgr",
+  "about": "Growth retardant used in mango to control leafy growth and encourage flowering.",
+  "helps": [
+   "flowerdrop"
+  ],
+  "keywords": [
+   "PACLOBUTRAZOLE 23% SC 1LT",
+   "Monzi Plus"
+  ],
+  "variants": [
+   {
+    "sku": "PGRS-PACL-MON-1LT",
+    "size": "1 L",
+    "price": 1650,
+    "spray": null,
+    "soil": null,
+    "image": "assets/img/p/PGRS-PACL-MON-1LT.webp"
+   }
+  ],
+  "hidden": false
+ },
+ {
+  "id": "mango-star-pro-max",
+  "name": "Mango Star Pro Max",
+  "brand": "Mango Star Pro Max",
+  "formula": "Paclobutrazol 40% SC",
+  "category": "pgr",
+  "about": "Growth retardant used in mango to control leafy growth and encourage flowering.",
+  "helps": [
+   "flowerdrop"
+  ],
+  "keywords": [
+   "PACLOBUTRAZOLE 40% SC 1LT",
+   "Mango Star Pro Max",
+   "మామిడి",
+   "mamidi"
+  ],
+  "variants": [
+   {
+    "sku": "PGRS-PACL-MAN-SPM-1LT",
+    "size": "1 L",
+    "price": 1750,
+    "spray": null,
+    "soil": null,
+    "image": "assets/img/p/PGRS-PACL-MAN-SPM-1LT.webp"
+   }
+  ],
+  "hidden": false
+ },
+ {
+  "id": "nutriwell",
+  "name": "Nutriwell",
+  "brand": "Nutriwell",
+  "formula": "Paclobutrazol 40% SC",
+  "category": "pgr",
+  "about": "Growth retardant used in mango to control leafy growth and encourage flowering.",
+  "helps": [
+   "flowerdrop"
+  ],
+  "keywords": [
+   "PACLOBUTRAZOLE 40% SC 1LT",
+   "NutriWell"
+  ],
+  "variants": [
+   {
+    "sku": "PGRS-PACL-NUT-1LT",
+    "size": "1 L",
+    "price": 1450,
+    "spray": null,
+    "soil": null,
+    "image": "assets/img/p/PGRS-PACL-NUT-1LT.webp"
+   }
+  ],
+  "hidden": false
+ },
+ {
+  "id": "plant-booster",
+  "name": "Plant Booster",
+  "brand": "",
+  "formula": "",
+  "category": "pgr",
+  "about": "General growth spray for the vegetative stage.",
+  "helps": [
+   "growth"
+  ],
+  "keywords": [
+   "PLANT BOOSTER 1LT"
+  ],
+  "variants": [
+   {
+    "sku": "PGRS-PLAN-1LT",
+    "size": "1 L",
+    "price": 450,
+    "spray": [
+     2.0,
+     3.0,
+     "ml"
+    ],
+    "soil": null,
+    "image": "assets/img/p/PGRS-PLAN-1LT.webp"
+   }
+  ],
+  "hidden": false,
+  "youtube": [
+   "pAsYjW0YEco"
+  ]
+ },
+ {
+  "id": "pinaka",
+  "name": "Pinaka",
+  "brand": "Pinaka",
+  "formula": "Pollinator",
+  "category": "pgr",
+  "about": "Spray used at flowering for better fruit setting.",
+  "helps": [
+   "flowerdrop"
+  ],
+  "keywords": [
+   "PINAKA",
+   "POLLINATOR 1LT",
+   "FlowerSetting"
+  ],
+  "variants": [
+   {
+    "sku": "PGRS-POLI-FLO-1LT",
+    "size": "1 L",
+    "price": 650,
+    "spray": [
+     2.0,
+     2.0,
+     "ml"
+    ],
+    "soil": null,
+    "image": "assets/img/p/PGRS-POLI-FLO-1LT.webp"
+   }
+  ],
+  "hidden": false,
+  "youtube": [
+   "HJncuMNs088"
+  ]
+ },
+ {
+  "id": "sizer-pro",
+  "name": "Sizer Pro",
+  "brand": "",
+  "formula": "",
+  "category": "pgr",
+  "about": "Used at the fruit-filling stage for size and weight.",
+  "helps": [
+   "fruitsize"
+  ],
+  "keywords": [
+   "SIZER PRO 1LT",
+   "SIZER PRO 20LT",
+   "SIZER PRO 25LT"
+  ],
+  "variants": [
+   {
+    "sku": "PGRS-SIZE-1LT",
+    "size": "1 L",
+    "price": 500,
+    "spray": [
+     2.0,
+     3.0,
+     "ml"
+    ],
+    "soil": null,
+    "image": "assets/img/p/PGRS-SIZE-1LT.webp"
+   },
+   {
+    "sku": "PGRS-SIZE-20LT",
+    "size": "20 L",
+    "price": 3200,
+    "spray": null,
+    "soil": [
+     3.0,
+     5.0,
+     "L"
+    ],
+    "image": "assets/img/p/PGRS-SIZE-20LT.webp",
+    "drawn": true
+   },
+   {
+    "sku": "PGRS-SIZE-25LT",
+    "size": "25 L",
+    "price": 4000,
+    "spray": null,
+    "soil": [
+     3.0,
+     5.0,
+     "L"
+    ],
+    "image": "assets/img/p/PGRS-SIZE-25LT.webp"
+   }
+  ],
+  "hidden": false,
+  "youtube": [
+   "N1NQte-Skro"
+  ]
+ },
+ {
+  "id": "bumper",
+  "name": "Bumper",
+  "brand": "Bumper",
+  "formula": "Triacontanol 0.01%",
+  "category": "pgr",
+  "about": "Natural plant growth stimulant for greener, fuller growth.",
+  "helps": [
+   "growth"
+  ],
+  "keywords": [
+   "TRICANONTANOL 0.01% 1LT",
+   "Bumper"
+  ],
+  "variants": [
+   {
+    "sku": "PGRS-TRIC-BUM-1LT",
+    "size": "1 L",
+    "price": 300,
+    "spray": [
+     2.0,
+     3.0,
+     "ml"
+    ],
+    "soil": null,
+    "image": "assets/img/p/PGRS-TRIC-BUM-1LT.webp"
+   }
+  ],
+  "hidden": false
+ },
+ {
+  "id": "sodium-nitrophenolate-snp",
+  "name": "Sodium Nitrophenolate (SNP)",
+  "brand": "",
+  "formula": "",
+  "category": "pgr",
+  "about": "Technical-grade growth stimulant. Sold by the gram.",
+  "helps": [
+   "growth"
+  ],
+  "keywords": [
+   "SODIUM NITROPHENOLATE 1GM",
+   "SNP"
+  ],
+  "variants": [
+   {
+    "sku": "PGRS-SODI-SNP-1GM",
+    "size": "per gram",
+    "price": 3,
+    "spray": null,
+    "soil": null,
+    "min": 50,
+    "step": 50,
+    "start": 100,
+    "image": "assets/img/p/PGRS-SODI-SNP-1GM.webp",
+    "drawn": true
+   }
+  ],
+  "hidden": false
+ },
+ {
+  "id": "solvent",
+  "name": "Solvent",
+  "brand": "",
+  "formula": "",
+  "category": "other",
+  "about": "",
+  "helps": [],
+  "keywords": [
+   "Solvent 1LT",
+   "Solvent"
+  ],
+  "variants": [
+   {
+    "sku": "GEN-SOLV-SOL-1LT",
+    "size": "1 L",
+    "price": null,
+    "spray": null,
+    "soil": null,
+    "image": "assets/img/p/GEN-SOLV-SOL-1LT.webp",
+    "drawn": true
+   }
+  ],
+  "hidden": false
+ },
+ {
+  "id": "np-mix",
+  "name": "NP Mix",
+  "brand": "",
+  "formula": "",
+  "category": "other",
+  "about": "",
+  "helps": [],
+  "keywords": [
+   "NP Mix"
+  ],
+  "variants": [
+   {
+    "sku": "GEN-NPMI-NPM-NA",
+    "size": "",
+    "price": null,
+    "spray": null,
+    "soil": null,
+    "image": "assets/img/p/GEN-NPMI-NPM-NA.webp",
+    "drawn": true
+   }
+  ],
+  "hidden": false
+ },
+ {
+  "id": "brahmastra",
+  "name": "Brahmastra",
+  "brand": "",
+  "formula": "",
+  "category": "other",
+  "about": "",
+  "helps": [],
+  "keywords": [
+   "BRAMSTRA",
+   "BRAHMASTRA 1LT",
+   "Brahmastra"
+  ],
+  "variants": [
+   {
+    "sku": "GEN-BRAH-BRA-1LT",
+    "size": "1 L",
+    "price": 2000,
+    "spray": null,
+    "soil": null,
+    "image": "assets/img/p/GEN-BRAH-BRA-1LT.webp",
+    "drawn": true
+   }
+  ],
+  "hidden": false
+ },
+ {
+  "id": "lulu",
+  "name": "Lulu",
+  "brand": "",
+  "formula": "",
+  "category": "other",
+  "about": "",
+  "helps": [],
+  "keywords": [
+   "LULU",
+   "LULU 1LT"
+  ],
+  "variants": [
+   {
+    "sku": "GEN-LULU-LUL-1LT",
+    "size": "1 L",
+    "price": 2400,
+    "spray": null,
+    "soil": null,
+    "image": "assets/img/p/GEN-LULU-LUL-1LT.webp",
+    "drawn": true
+   }
+  ],
+  "hidden": false
+ },
+ {
+  "id": "rocket-npk-777",
+  "name": "Rocket NPK 777",
+  "brand": "",
+  "formula": "",
+  "category": "npk",
+  "about": "Liquid NPK nutrition for crop growth.",
+  "helps": [
+   "growth"
+  ],
+  "keywords": [
+   "NPK777",
+   "ROCKET",
+   "ROCKET 1LT",
+   "NPK 777"
+  ],
+  "variants": [
+   {
+    "sku": "NPK-ROCK-NPK-1LT",
+    "size": "1 L",
+    "price": 400,
+    "spray": null,
+    "soil": null,
+    "image": "assets/img/p/NPK-ROCK-NPK-1LT.webp",
+    "drawn": true
+   }
+  ],
+  "hidden": false
+ }
+]
